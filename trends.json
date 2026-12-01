@@ -1,21 +1,25 @@
 {
- "generated": "2026-11-30T04:14:44+00:00",
+ "generated": "2026-12-01T04:05:32+00:00",
  "window_hours": 48,
  "counts": {
-  "tiktok": 13,
-  "youtube": 6
+  "tiktok": 12,
+  "youtube": 5
  },
  "top_terms": [
   [
    "barça",
-   2
+   3
   ],
   [
    "liga",
    2
   ],
   [
-   "trampas",
+   "flick",
+   2
+  ],
+  [
+   "minuteplus",
    2
   ],
   [
@@ -31,12 +35,12 @@
    2
   ],
   [
-   "bench",
-   2
+   "brutal",
+   1
   ],
   [
-   "trafford",
-   2
+   "raphinha",
+   1
   ],
   [
    "exhibición",
@@ -47,23 +51,11 @@
    1
   ],
   [
-   "raphinha",
-   1
-  ],
-  [
    "lamine",
    1
   ],
   [
-   "brutal",
-   1
-  ],
-  [
    "hattrick",
-   1
-  ],
-  [
-   "bola",
    1
   ],
   [
@@ -75,59 +67,7 @@
    1
   ],
   [
-   "alavés",
-   1
-  ],
-  [
-   "termonuclear",
-   1
-  ],
-  [
-   "pierde",
-   1
-  ],
-  [
-   "bombazo",
-   1
-  ],
-  [
-   "topic",
-   1
-  ],
-  [
-   "hombres",
-   1
-  ],
-  [
-   "mujeres",
-   1
-  ],
-  [
-   "existe",
-   1
-  ],
-  [
-   "amor",
-   1
-  ],
-  [
-   "entre",
-   1
-  ],
-  [
-   "situación",
-   1
-  ],
-  [
-   "gavi",
-   1
-  ],
-  [
-   "entender",
-   1
-  ],
-  [
-   "flick",
+   "bola",
    1
   ],
   [
@@ -143,10 +83,6 @@
    1
   ],
   [
-   "minuteplus",
-   1
-  ],
-  [
    "doku",
    1
   ],
@@ -155,15 +91,7 @@
    1
   ],
   [
-   "christmas",
-   1
-  ],
-  [
    "officials",
-   1
-  ],
-  [
-   "send",
    1
   ],
   [
@@ -171,27 +99,15 @@
    1
   ],
   [
+   "christmas",
+   1
+  ],
+  [
+   "send",
+   1
+  ],
+  [
    "want",
-   1
-  ],
-  [
-   "everton",
-   1
-  ],
-  [
-   "liverpool",
-   1
-  ],
-  [
-   "right",
-   1
-  ],
-  [
-   "flank",
-   1
-  ],
-  [
-   "dangerous",
    1
   ],
   [
@@ -199,7 +115,23 @@
    1
   ],
   [
-   "talents",
+   "everton",
+   1
+  ],
+  [
+   "flank",
+   1
+  ],
+  [
+   "right",
+   1
+  ],
+  [
+   "liverpool",
+   1
+  ],
+  [
+   "dangerous",
    1
   ],
   [
@@ -211,11 +143,15 @@
    1
   ],
   [
+   "talents",
+   1
+  ],
+  [
    "failure",
    1
   ],
   [
-   "yoro",
+   "bench",
    1
   ],
   [
@@ -227,27 +163,147 @@
    1
   ],
   [
+   "yoro",
+   1
+  ],
+  [
    "reliable",
    1
   ],
   [
-   "name",
+   "otro",
    1
   ],
   [
-   "desperately",
+   "sobrevalorado",
    1
   ],
   [
-   "needs",
+   "está",
    1
   ],
   [
-   "pure",
+   "guardiola",
+   1
+  ],
+  [
+   "rompe",
+   1
+  ],
+  [
+   "dice",
+   1
+  ],
+  [
+   "guijarro",
+   1
+  ],
+  [
+   "récord",
+   1
+  ],
+  [
+   "silencio",
+   1
+  ],
+  [
+   "medios",
+   1
+  ],
+  [
+   "robados",
+   1
+  ],
+  [
+   "total",
+   1
+  ],
+  [
+   "penaltis",
+   1
+  ],
+  [
+   "tres",
+   1
+  ],
+  [
+   "premier",
+   1
+  ],
+  [
+   "league",
+   1
+  ],
+  [
+   "city",
+   1
+  ],
+  [
+   "explains",
+   1
+  ],
+  [
+   "nico",
    1
   ]
  ],
  "items": [
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Why does the Premier League have so much inconsistent refereeing #tiktokcampaign #globalfootball",
+   "engagement": 2270,
+   "published": "2026-12-01T03:10:36+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7714167620869672206"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "FÀBREGAS’ Reaction Explains Why Nico Paz Should Stay At Como #manchesterunited #realmadrid #como #nicopaz",
+   "engagement": 5570,
+   "published": "2026-11-30T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7713995985537584404"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "FLICK ROMPE OTRO RÉCORD DE GUARDIOLA y GUIJARRO DICE QUE ESTÁ SOBREVALORADO",
+   "engagement": 33421,
+   "published": "2026-11-30T16:11:10+00:00",
+   "url": "https://www.youtube.com/watch?v=r6dw8SFx62E"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "Gyökeres Is Running Out Of Excuses #premierleague #arsenal #gyokeres",
+   "engagement": 8470,
+   "published": "2026-11-30T14:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7713948587918494982"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "INCREÍBLE ROBO AL BARÇA: ¡TRES PENALTIS ROBADOS Y SILENCIO TOTAL EN LOS MEDIOS!",
+   "engagement": 27079,
+   "published": "2026-11-30T13:55:52+00:00",
+   "url": "https://www.youtube.com/watch?v=FjxfInnYrDY"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Why are Man City fans saying they just got robbed by the refs #5MinutePlus",
+   "engagement": 183400,
+   "published": "2026-11-30T09:04:08+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7713887678751690014"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "ISAK Was Chasing Salah’s Record And Ended Up Chasing Ferran Torres #premierleague #liverpool #isak",
+   "engagement": 3681,
+   "published": "2026-11-30T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7713710549623950610"
+  },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
@@ -327,78 +383,6 @@
    "engagement": 24714,
    "published": "2026-11-29T05:39:10+00:00",
    "url": "https://www.youtube.com/watch?v=O7o5-kKfCcE"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "¡BOMBAZO TERMONUCLEAR! ¡EL TRAMPAS PIERDE 1 2 CONTRA EL ALAVÉS!",
-   "engagement": 84969,
-   "published": "2026-11-28T22:58:44+00:00",
-   "url": "https://www.youtube.com/watch?v=L95GVnSF0-4"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "OLD TRAFFORD Desperately Needs A New Name After This #premierleague #manchesterunited #pochettino",
-   "engagement": 37600,
-   "published": "2026-11-28T20:30:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7713311719518489876"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "#5minuteplus football legends who somehow got even better after retiring",
-   "engagement": 226700,
-   "published": "2026-11-28T19:55:41+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7713313356517526798"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "POCHETTINO’s Old Trafford Welcome Was Pure Emotional Damage #premierleague #pochettino #manchesterunited",
-   "engagement": 16800,
-   "published": "2026-11-28T17:55:07+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7713282387148328213"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "OFF TOPIC | EL AMOR ENTRE HOMBRES Y MUJERES (casi) NO EXISTE",
-   "engagement": 18496,
-   "published": "2026-11-28T16:51:09+00:00",
-   "url": "https://www.youtube.com/watch?v=d2ErtUllc0I"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "HAY QUE SER MUY TRAMPAS PARA NO ENTENDER LA SITUACIÓN DE GAVI",
-   "engagement": 31457,
-   "published": "2026-11-28T15:03:18+00:00",
-   "url": "https://www.youtube.com/watch?v=5qmv7Rng1XE"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "#5minuteplus Football players who have the most interesting futures",
-   "engagement": 13000,
-   "published": "2026-11-28T14:08:05+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7713223687633243405"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "ALONSO Has A Goal Machine On The Bench #premierleague #chelsea #emegha",
-   "engagement": 10600,
-   "published": "2026-11-28T13:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7713200936042122502"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "GOALKEEPERS Don’t Have The Protection Most Football Fans Think They Do#premierleague #championsleague",
-   "engagement": 3411,
-   "published": "2026-11-28T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7713009208316284178"
   }
  ]
 }
