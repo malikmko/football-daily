@@ -1,145 +1,37 @@
 {
- "generated": "2026-12-02T04:06:39+00:00",
+ "generated": "2026-12-03T04:07:26+00:00",
  "window_hours": 48,
  "counts": {
-  "tiktok": 9,
-  "youtube": 4
+  "youtube": 4,
+  "tiktok": 11
  },
  "top_terms": [
   [
-   "flick",
-   2
-  ],
-  [
    "minuteplus",
-   2
-  ],
-  [
-   "dice",
-   1
-  ],
-  [
-   "guijarro",
-   1
-  ],
-  [
-   "rompe",
-   1
-  ],
-  [
-   "guardiola",
-   1
-  ],
-  [
-   "está",
-   1
-  ],
-  [
-   "sobrevalorado",
-   1
-  ],
-  [
-   "récord",
-   1
-  ],
-  [
-   "otro",
-   1
-  ],
-  [
-   "silencio",
-   1
+   3
   ],
   [
    "barça",
-   1
+   2
   ],
   [
-   "medios",
-   1
+   "might",
+   2
   ],
   [
-   "robados",
-   1
+   "starting",
+   2
   ],
   [
-   "tres",
-   1
-  ],
-  [
-   "penaltis",
-   1
-  ],
-  [
-   "total",
-   1
-  ],
-  [
-   "league",
-   1
-  ],
-  [
-   "premier",
-   1
-  ],
-  [
-   "city",
-   1
-  ],
-  [
-   "explains",
-   1
-  ],
-  [
-   "fàbregas",
-   1
-  ],
-  [
-   "nico",
-   1
-  ],
-  [
-   "stay",
-   1
-  ],
-  [
-   "excuses",
-   1
-  ],
-  [
-   "gyökeres",
-   1
-  ],
-  [
-   "record",
-   1
-  ],
-  [
-   "salah",
-   1
-  ],
-  [
-   "ferran",
-   1
-  ],
-  [
-   "torres",
-   1
-  ],
-  [
-   "chasing",
-   1
-  ],
-  [
-   "isak",
-   1
-  ],
-  [
-   "ended",
+   "manipula",
    1
   ],
   [
    "imagen",
+   1
+  ],
+  [
+   "piscinazo",
    1
   ],
   [
@@ -151,11 +43,7 @@
    1
   ],
   [
-   "piscinazo",
-   1
-  ],
-  [
-   "manipula",
+   "bellingham",
    1
   ],
   [
@@ -163,27 +51,15 @@
    1
   ],
   [
-   "bellingham",
-   1
-  ],
-  [
-   "harto",
-   1
-  ],
-  [
    "victorias",
    1
   ],
   [
-   "llevamos",
+   "flick",
    1
   ],
   [
-   "partidos",
-   1
-  ],
-  [
-   "pregúntale",
+   "demasiado",
    1
   ],
   [
@@ -191,11 +67,23 @@
    1
   ],
   [
+   "partidos",
+   1
+  ],
+  [
    "encajamos",
    1
   ],
   [
-   "demasiado",
+   "llevamos",
+   1
+  ],
+  [
+   "harto",
+   1
+  ],
+  [
+   "pregúntale",
    1
   ],
   [
@@ -211,15 +99,7 @@
    1
   ],
   [
-   "managers",
-   1
-  ],
-  [
    "class",
-   1
-  ],
-  [
-   "annoy",
    1
   ],
   [
@@ -227,7 +107,7 @@
    1
   ],
   [
-   "world",
+   "managers",
    1
   ],
   [
@@ -235,7 +115,11 @@
    1
   ],
   [
-   "havertz",
+   "annoy",
+   1
+  ],
+  [
+   "world",
    1
   ],
   [
@@ -245,9 +129,197 @@
   [
    "realised",
    1
+  ],
+  [
+   "havertz",
+   1
+  ],
+  [
+   "celebration",
+   1
+  ],
+  [
+   "whistle",
+   1
+  ],
+  [
+   "emirates",
+   1
+  ],
+  [
+   "final",
+   1
+  ],
+  [
+   "completely",
+   1
+  ],
+  [
+   "battle",
+   1
+  ],
+  [
+   "lamine",
+   1
+  ],
+  [
+   "yamal",
+   1
+  ],
+  [
+   "trampas",
+   1
+  ],
+  [
+   "revientan",
+   1
+  ],
+  [
+   "messiánico",
+   1
+  ],
+  [
+   "gran",
+   1
+  ],
+  [
+   "lacayo",
+   1
+  ],
+  [
+   "golpe",
+   1
+  ],
+  [
+   "otro",
+   1
+  ],
+  [
+   "mesa",
+   1
+  ],
+  [
+   "aleti",
+   1
+  ],
+  [
+   "todo",
+   1
+  ],
+  [
+   "does",
+   1
+  ],
+  [
+   "ronaldos",
+   1
+  ],
+  [
+   "important",
+   1
+  ],
+  [
+   "assist",
+   1
+  ],
+  [
+   "liverpool",
+   1
+  ],
+  [
+   "linesman",
+   1
+  ],
+  [
+   "estêvão",
+   1
+  ],
+  [
+   "alonso",
+   1
+  ],
+  [
+   "decisions",
+   1
+  ],
+  [
+   "ridiculous",
+   1
   ]
  ],
  "items": [
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "¡UN GRAN BARÇA Y UN LAMINE YAMAL MESSIÁNICO REVIENTAN AL LACAYO DEL TRAMPAS!",
+   "engagement": 29111,
+   "published": "2026-12-02T23:59:38+00:00",
+   "url": "https://www.youtube.com/watch?v=9x4U6v2Lfko"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "LIVERPOOL’s Most Important Assist Might Have Come From The Linesman #premierleague #liverpool #wirtz #szoboslai",
+   "engagement": 5146,
+   "published": "2026-12-02T23:12:30+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7714848456526908692"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "ESTÊVÃO Just Made Alonso’s Starting XI Decisions Look Ridiculous #chelsea #premierleague #estevao",
+   "engagement": 28300,
+   "published": "2026-12-02T22:04:31+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7714830948193389845"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "PALMER’s Decline Might Be The Biggest Tactical Illusion In The Premier League #chelsea #premierleague #palmer #paz",
+   "engagement": 4915,
+   "published": "2026-12-02T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7714750868222053653"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Football clubs that were supposed to be bad but accidentally became one of the best #5MinutePlus",
+   "engagement": 406100,
+   "published": "2026-12-02T17:35:03+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7714761380460612877"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "WIRTZ Beat The Flop Allegations With A Supermarket Shopping List #premierleague #liverpool #wirtz",
+   "engagement": 5712,
+   "published": "2026-12-02T14:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7714669741754912001"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Does Ronaldos son really have what it takes to play pro football with his dad #5MinutePlus",
+   "engagement": 63000,
+   "published": "2026-12-02T07:46:58+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7714609588431113485"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "BARÇA vs ALETI | ¡CON TODO A DAR OTRO GOLPE EN LA MESA!",
+   "engagement": 45504,
+   "published": "2026-12-02T06:19:11+00:00",
+   "url": "https://www.youtube.com/watch?v=EfTkBVpevKY"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "NGUMOHA Is Starting To Confuse Football With A Skill Compilation #premierleague #liverpool #ngumoha",
+   "engagement": 7550,
+   "published": "2026-12-02T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7714403023308524818"
+  },
   {
    "platform": "tiktok",
    "source": "@ahmedsgoal",
@@ -295,62 +367,6 @@
    "engagement": 60700,
    "published": "2026-12-01T05:05:00+00:00",
    "url": "https://www.tiktok.com/@goallineshorts/video/7714047852913134868"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "Why does the Premier League have so much inconsistent refereeing #tiktokcampaign #globalfootball",
-   "engagement": 2270,
-   "published": "2026-12-01T03:10:36+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7714167620869672206"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "FÀBREGAS’ Reaction Explains Why Nico Paz Should Stay At Como #manchesterunited #realmadrid #como #nicopaz",
-   "engagement": 5570,
-   "published": "2026-11-30T18:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7713995985537584404"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "FLICK ROMPE OTRO RÉCORD DE GUARDIOLA y GUIJARRO DICE QUE ESTÁ SOBREVALORADO",
-   "engagement": 33421,
-   "published": "2026-11-30T16:11:10+00:00",
-   "url": "https://www.youtube.com/watch?v=r6dw8SFx62E"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "Gyökeres Is Running Out Of Excuses #premierleague #arsenal #gyokeres",
-   "engagement": 8470,
-   "published": "2026-11-30T14:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7713948587918494982"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "INCREÍBLE ROBO AL BARÇA: ¡TRES PENALTIS ROBADOS Y SILENCIO TOTAL EN LOS MEDIOS!",
-   "engagement": 27079,
-   "published": "2026-11-30T13:55:52+00:00",
-   "url": "https://www.youtube.com/watch?v=FjxfInnYrDY"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "Why are Man City fans saying they just got robbed by the refs #5MinutePlus",
-   "engagement": 183400,
-   "published": "2026-11-30T09:04:08+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7713887678751690014"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "ISAK Was Chasing Salah’s Record And Ended Up Chasing Ferran Torres #premierleague #liverpool #isak",
-   "engagement": 3681,
-   "published": "2026-11-30T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7713710549623950610"
   }
  ]
 }
