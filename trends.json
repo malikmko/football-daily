@@ -1,17 +1,21 @@
 {
- "generated": "2026-12-03T04:07:26+00:00",
+ "generated": "2026-12-05T04:13:06+00:00",
  "window_hours": 48,
  "counts": {
-  "youtube": 4,
-  "tiktok": 11
+  "tiktok": 10,
+  "youtube": 6
  },
  "top_terms": [
   [
    "minuteplus",
-   3
+   4
   ],
   [
    "barça",
+   2
+  ],
+  [
+   "flick",
    2
   ],
   [
@@ -19,143 +23,79 @@
    2
   ],
   [
-   "starting",
+   "pochettino",
    2
   ],
   [
-   "manipula",
+   "xavi",
    1
   ],
   [
-   "imagen",
+   "esto",
    1
   ],
   [
-   "piscinazo",
+   "hubiera",
    1
   ],
   [
-   "hacemos",
+   "fichado",
    1
   ],
   [
-   "laporta",
+   "pasado",
    1
   ],
   [
-   "bellingham",
+   "calma",
    1
   ],
   [
-   "algo",
+   "adeyemi",
    1
   ],
   [
-   "victorias",
+   "necesitamos",
    1
   ],
   [
-   "flick",
+   "karim",
    1
   ],
   [
-   "demasiado",
+   "ruegan",
    1
   ],
   [
-   "cruyff",
+   "afición",
    1
   ],
   [
-   "partidos",
+   "barcelonismo",
    1
   ],
   [
-   "encajamos",
+   "araujo",
    1
   ],
   [
-   "llevamos",
+   "fiche",
    1
   ],
   [
-   "harto",
+   "diferencia",
    1
   ],
   [
-   "pregúntale",
+   "liverpool",
    1
   ],
   [
-   "professional",
+   "lesionado",
    1
   ],
   [
-   "referees",
-   1
-  ],
-  [
-   "replace",
-   1
-  ],
-  [
-   "class",
-   1
-  ],
-  [
-   "cherki",
-   1
-  ],
-  [
-   "managers",
-   1
-  ],
-  [
-   "already",
-   1
-  ],
-  [
-   "annoy",
-   1
-  ],
-  [
-   "world",
-   1
-  ],
-  [
-   "awkward",
-   1
-  ],
-  [
-   "realised",
-   1
-  ],
-  [
-   "havertz",
-   1
-  ],
-  [
-   "celebration",
-   1
-  ],
-  [
-   "whistle",
-   1
-  ],
-  [
-   "emirates",
-   1
-  ],
-  [
-   "final",
-   1
-  ],
-  [
-   "completely",
-   1
-  ],
-  [
-   "battle",
+   "hasta",
    1
   ],
   [
@@ -167,206 +107,246 @@
    1
   ],
   [
-   "trampas",
+   "volverá",
    1
   ],
   [
-   "revientan",
+   "ganar",
    1
   ],
   [
-   "messiánico",
+   "quedan",
    1
   ],
   [
-   "gran",
+   "partidos",
    1
   ],
   [
-   "lacayo",
+   "masia",
    1
   ],
   [
-   "golpe",
+   "nadie",
    1
   ],
   [
-   "otro",
+   "experimento",
    1
   ],
   [
-   "mesa",
+   "manchester",
    1
   ],
   [
-   "aleti",
+   "united",
    1
   ],
   [
-   "todo",
+   "wilcox",
    1
   ],
   [
-   "does",
+   "jason",
    1
   ],
   [
-   "ronaldos",
+   "haaland",
    1
   ],
   [
-   "important",
+   "white",
    1
   ],
   [
-   "assist",
+   "praised",
    1
   ],
   [
-   "liverpool",
+   "gabriel",
    1
   ],
   [
-   "linesman",
+   "playmaker",
    1
   ],
   [
-   "estêvão",
+   "arsenal",
    1
   ],
   [
-   "alonso",
+   "striker",
    1
   ],
   [
-   "decisions",
+   "decision",
    1
   ],
   [
-   "ridiculous",
+   "tactical",
+   1
+  ],
+  [
+   "neto",
+   1
+  ],
+  [
+   "disobedience",
+   1
+  ],
+  [
+   "chelsea",
+   1
+  ],
+  [
+   "politest",
+   1
+  ],
+  [
+   "question",
+   1
+  ],
+  [
+   "bruno",
+   1
+  ],
+  [
+   "starting",
+   1
+  ],
+  [
+   "loophole",
    1
   ]
  ],
  "items": [
   {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "That’s What Makes Haaland Different #premierleague #haaland",
+   "engagement": 10300,
+   "published": "2026-12-04T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7715474442943466772"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "EVERYONE Praised Gabriel — But Look At What Ben White Did #premierleague #arsenal #benwhite #gabriel",
+   "engagement": 4332,
+   "published": "2026-12-04T14:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7715425627343424774"
+  },
+  {
    "platform": "youtube",
    "source": "Míster Seitán",
-   "title": "¡UN GRAN BARÇA Y UN LAMINE YAMAL MESSIÁNICO REVIENTAN AL LACAYO DEL TRAMPAS!",
-   "engagement": 29111,
-   "published": "2026-12-02T23:59:38+00:00",
-   "url": "https://www.youtube.com/watch?v=9x4U6v2Lfko"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "LIVERPOOL’s Most Important Assist Might Have Come From The Linesman #premierleague #liverpool #wirtz #szoboslai",
-   "engagement": 5146,
-   "published": "2026-12-02T23:12:30+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7714848456526908692"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "ESTÊVÃO Just Made Alonso’s Starting XI Decisions Look Ridiculous #chelsea #premierleague #estevao",
-   "engagement": 28300,
-   "published": "2026-12-02T22:04:31+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7714830948193389845"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "PALMER’s Decline Might Be The Biggest Tactical Illusion In The Premier League #chelsea #premierleague #palmer #paz",
-   "engagement": 4915,
-   "published": "2026-12-02T18:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7714750868222053653"
+   "title": "ESTO ES LO QUE HUBIERA PASADO SI EL BARÇA NO HUBIERA FICHADO A XAVI Y FLICK",
+   "engagement": 31688,
+   "published": "2026-12-04T13:00:01+00:00",
+   "url": "https://www.youtube.com/watch?v=it7qQrqBZgQ"
   },
   {
    "platform": "tiktok",
    "source": "@ahmedsgoal",
-   "title": "Football clubs that were supposed to be bad but accidentally became one of the best #5MinutePlus",
-   "engagement": 406100,
-   "published": "2026-12-02T17:35:03+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7714761380460612877"
+   "title": "Players who were stuck on the bench but then became unstoppable #5MinutePlus",
+   "engagement": 56700,
+   "published": "2026-12-04T12:18:40+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7715422164333153549"
+  },
+  {
+   "platform": "youtube",
+   "source": "Albert Blaya Sensat",
+   "title": "La MASIA nunca había sacado un jugador ASÍ",
+   "engagement": 19716,
+   "published": "2026-12-04T11:25:44+00:00",
+   "url": "https://www.youtube.com/watch?v=Vps5RGudjqo"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "HAY QUE IR CON CALMA CON ADEYEMI PERO... ¡TE NECESITAMOS KARIM!",
+   "engagement": 29644,
+   "published": "2026-12-04T10:11:42+00:00",
+   "url": "https://www.youtube.com/watch?v=ZFMGBiEYLyI"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "WIRTZ Beat The Flop Allegations With A Supermarket Shopping List #premierleague #liverpool #wirtz",
-   "engagement": 5712,
-   "published": "2026-12-02T14:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7714669741754912001"
+   "title": "ARSENAL’s Striker Problem Might Actually Be Their Playmaker #premierleague #arsenal",
+   "engagement": 12300,
+   "published": "2026-12-04T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7715142120843136277"
+  },
+  {
+   "platform": "youtube",
+   "source": "Albert Blaya Sensat",
+   "title": "Lo que NADIE ve del EXPERIMENTO de FLICK (Y va a cambiar al Barça)",
+   "engagement": 32293,
+   "published": "2026-12-03T18:37:57+00:00",
+   "url": "https://www.youtube.com/watch?v=gi4IBdHd0VU"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "NETO’s Disobedience Might Be The Best Tactical Decision Of Chelsea’s Season #premierleague #chelsea #estevao #xabialonso",
+   "engagement": 88800,
+   "published": "2026-12-03T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7715084481798933780"
   },
   {
    "platform": "tiktok",
    "source": "@ahmedsgoal",
-   "title": "Does Ronaldos son really have what it takes to play pro football with his dad #5MinutePlus",
-   "engagement": 63000,
-   "published": "2026-12-02T07:46:58+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7714609588431113485"
+   "title": "Who even is Jason Wilcox the guy Manchester United just sacked #5MinutePlus",
+   "engagement": 42100,
+   "published": "2026-12-03T17:30:04+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7715131320799677710"
   },
   {
    "platform": "youtube",
    "source": "Míster Seitán",
-   "title": "BARÇA vs ALETI | ¡CON TODO A DAR OTRO GOLPE EN LA MESA!",
-   "engagement": 45504,
-   "published": "2026-12-02T06:19:11+00:00",
-   "url": "https://www.youtube.com/watch?v=EfTkBVpevKY"
+   "title": "RUEGAN A ARAUJO QUE FICHE YA POR EL LIVERPOOL | QUÉ DIFERENCIA DE AFICIÓN CON EL BARCELONISMO",
+   "engagement": 35649,
+   "published": "2026-12-03T16:18:33+00:00",
+   "url": "https://www.youtube.com/watch?v=jv5xZLMF7j8"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "LAMINE YAMAL LESIONADO, NO VOLVERÁ HASTA 2027 | A GANAR POR LAMINE LOS 5 PARTIDOS QUE QUEDAN DE 2026",
+   "engagement": 57619,
+   "published": "2026-12-03T14:41:40+00:00",
+   "url": "https://www.youtube.com/watch?v=uoCR3fH8Gys"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "NGUMOHA Is Starting To Confuse Football With A Skill Compilation #premierleague #liverpool #ngumoha",
-   "engagement": 7550,
-   "published": "2026-12-02T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7714403023308524818"
+   "title": "POCHETTINO Found The Politest Way To Question His Players’ Football IQ #premierleague #manchesterunited #shaw",
+   "engagement": 8875,
+   "published": "2026-12-03T14:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7715040685031787794"
   },
   {
    "platform": "tiktok",
    "source": "@ahmedsgoal",
-   "title": "Can AI Replace Professional Referees #5MinutePlus",
-   "engagement": 7453,
-   "published": "2026-12-01T20:10:19+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7714430442102983950"
+   "title": "Moments that changed football history forever #5MinutePlus",
+   "engagement": 27900,
+   "published": "2026-12-03T12:09:11+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7715048630893251853"
   },
   {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "AS MANIPULA IMAGEN DEL PISCINAZO DE BELLINGHAM | ¿LAPORTA HACEMOS ALGO O QUÉ?",
-   "engagement": 29712,
-   "published": "2026-12-01T19:19:16+00:00",
-   "url": "https://www.youtube.com/watch?v=H8PPguPkHo4"
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Moments that changed a players career forever #5MinutePlus",
+   "engagement": 128800,
+   "published": "2026-12-03T07:54:22+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7714982658861829390"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "CHERKI Has Already Found A Way To Annoy Two World-Class Managers #premierleague #mancity #cherki",
-   "engagement": 11400,
-   "published": "2026-12-01T18:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7714375632767012114"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "FLICK HARTO: \"¿ENCAJAMOS DEMASIADO?... PREGÚNTALE A CRUYFF. LLEVAMOS 13 VICTORIAS EN 14 PARTIDOS...\"",
-   "engagement": 39321,
-   "published": "2026-12-01T15:23:13+00:00",
-   "url": "https://www.youtube.com/watch?v=HLeU2RK1orc"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "KAI Havertz Realised Something Very Awkward Mid-Celebration #premierleague #arsenal #havertz",
-   "engagement": 14000,
-   "published": "2026-12-01T14:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7714298574581861639"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "THE Final Whistle Started A Completely Different Battle At The Emirates #premierleague #mancity #arsenal",
-   "engagement": 60700,
-   "published": "2026-12-01T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7714047852913134868"
+   "title": "BRUNO Found A Loophole In Pochettino’s Starting XI #premierleague #brunofernandes #manchesterunited",
+   "engagement": 131400,
+   "published": "2026-12-03T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7714870199563980052"
   }
  ]
 }
