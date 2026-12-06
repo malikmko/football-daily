@@ -1,37 +1,37 @@
 {
- "generated": "2026-12-05T04:13:06+00:00",
+ "generated": "2026-12-06T04:13:35+00:00",
  "window_hours": 48,
  "counts": {
-  "tiktok": 10,
-  "youtube": 6
+  "youtube": 6,
+  "tiktok": 12
  },
  "top_terms": [
   [
-   "minuteplus",
+   "barça",
    4
   ],
   [
-   "barça",
-   2
-  ],
-  [
-   "flick",
-   2
+   "minuteplus",
+   3
   ],
   [
    "might",
+   3
+  ],
+  [
+   "adeyemi",
    2
   ],
   [
-   "pochettino",
+   "liverpool",
    2
   ],
   [
-   "xavi",
+   "fichado",
    1
   ],
   [
-   "esto",
+   "xavi",
    1
   ],
   [
@@ -39,7 +39,7 @@
    1
   ],
   [
-   "fichado",
+   "esto",
    1
   ],
   [
@@ -47,11 +47,7 @@
    1
   ],
   [
-   "calma",
-   1
-  ],
-  [
-   "adeyemi",
+   "flick",
    1
   ],
   [
@@ -59,67 +55,11 @@
    1
   ],
   [
+   "calma",
+   1
+  ],
+  [
    "karim",
-   1
-  ],
-  [
-   "ruegan",
-   1
-  ],
-  [
-   "afición",
-   1
-  ],
-  [
-   "barcelonismo",
-   1
-  ],
-  [
-   "araujo",
-   1
-  ],
-  [
-   "fiche",
-   1
-  ],
-  [
-   "diferencia",
-   1
-  ],
-  [
-   "liverpool",
-   1
-  ],
-  [
-   "lesionado",
-   1
-  ],
-  [
-   "hasta",
-   1
-  ],
-  [
-   "lamine",
-   1
-  ],
-  [
-   "yamal",
-   1
-  ],
-  [
-   "volverá",
-   1
-  ],
-  [
-   "ganar",
-   1
-  ],
-  [
-   "quedan",
-   1
-  ],
-  [
-   "partidos",
    1
   ],
   [
@@ -127,31 +67,11 @@
    1
   ],
   [
-   "nadie",
-   1
-  ],
-  [
-   "experimento",
-   1
-  ],
-  [
-   "manchester",
-   1
-  ],
-  [
-   "united",
-   1
-  ],
-  [
-   "wilcox",
-   1
-  ],
-  [
-   "jason",
-   1
-  ],
-  [
    "haaland",
+   1
+  ],
+  [
+   "gabriel",
    1
   ],
   [
@@ -163,7 +83,7 @@
    1
   ],
   [
-   "gabriel",
+   "striker",
    1
   ],
   [
@@ -175,35 +95,99 @@
    1
   ],
   [
-   "striker",
+   "show",
    1
   ],
   [
-   "decision",
+   "brutal",
    1
   ],
   [
-   "tactical",
+   "doblete",
    1
   ],
   [
-   "neto",
+   "escenario",
    1
   ],
   [
-   "disobedience",
+   "clave",
    1
   ],
   [
-   "chelsea",
+   "raphinha",
    1
   ],
   [
-   "politest",
+   "difícil",
    1
   ],
   [
-   "question",
+   "goleada",
+   1
+  ],
+  [
+   "gavi",
+   1
+  ],
+  [
+   "solo",
+   1
+  ],
+  [
+   "yamal",
+   1
+  ],
+  [
+   "celta",
+   1
+  ],
+  [
+   "ausencia",
+   1
+  ],
+  [
+   "alto",
+   1
+  ],
+  [
+   "riesgo",
+   1
+  ],
+  [
+   "partido",
+   1
+  ],
+  [
+   "lamine",
+   1
+  ],
+  [
+   "nadie",
+   1
+  ],
+  [
+   "jugar",
+   1
+  ],
+  [
+   "people",
+   1
+  ],
+  [
+   "somehow",
+   1
+  ],
+  [
+   "dalot",
+   1
+  ],
+  [
+   "playmaking",
+   1
+  ],
+  [
+   "activated",
    1
   ],
   [
@@ -211,15 +195,147 @@
    1
   ],
   [
-   "starting",
+   "ability",
    1
   ],
   [
-   "loophole",
+   "angry",
+   1
+  ],
+  [
+   "estêvão",
+   1
+  ],
+  [
+   "mannequin",
+   1
+  ],
+  [
+   "training",
+   1
+  ],
+  [
+   "captain",
+   1
+  ],
+  [
+   "lose",
+   1
+  ],
+  [
+   "lifelines",
+   1
+  ],
+  [
+   "managed",
+   1
+  ],
+  [
+   "spectators",
+   1
+  ],
+  [
+   "cunha",
+   1
+  ],
+  [
+   "mbeumo",
+   1
+  ],
+  [
+   "expensive",
    1
   ]
  ],
  "items": [
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "BRUTAL BARÇA GOLEADA EN DIFÍCIL ESCENARIO | GOL CLAVE DE GAVI | SHOW ADEYEMI | DOBLETE DE RAPHINHA",
+   "engagement": 31367,
+   "published": "2026-12-05T23:32:14+00:00",
+   "url": "https://www.youtube.com/watch?v=ziZ-S3PCLSU"
+  },
+  {
+   "platform": "youtube",
+   "source": "Albert Blaya Sensat",
+   "title": "Nadie puede JUGAR contra este BARÇA",
+   "engagement": 4986,
+   "published": "2026-12-05T23:11:29+00:00",
+   "url": "https://www.youtube.com/watch?v=Ly-mB3erPLU"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "football fans who stopped their own teams matches from happening",
+   "engagement": 52500,
+   "published": "2026-12-05T21:50:20+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7715940558568525086"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "BRUNO Was So Angry He Somehow Activated Dalot’s Playmaking Ability #premierleague #manchesterunited #brunofernandes",
+   "engagement": 31200,
+   "published": "2026-12-05T19:31:06+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7715904697588141333"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "People who made money in the craziest ways bought a football club then completely transformed it #5MinutePlus",
+   "engagement": 53700,
+   "published": "2026-12-05T17:59:05+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7715880929436126477"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "ESTÊVÃO Made Liverpool’s Captain Look Like A Training Mannequin #premierleague #chelsea #liverpool #estevao",
+   "engagement": 14000,
+   "published": "2026-12-05T17:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7715858442094660885"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "LIVERPOOL Got Two Lifelines From VAR And Still Managed To Lose #premierleague #chelsea #liverpool",
+   "engagement": 48300,
+   "published": "2026-12-05T15:12:53+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7715838174165077269"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Football players who transformed into the worlds most wanted managers #5MinutePlus",
+   "engagement": 161000,
+   "published": "2026-12-05T13:00:32+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7715803956558957855"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "CUNHA And Mbeumo Might Be The Most Expensive Spectators In England #premierleague #manchesterunited #pochettino",
+   "engagement": 30100,
+   "published": "2026-12-05T10:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7715752852127223060"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "BARÇA vs CELTA | PARTIDO DE ALTO RIESGO, Y NO SOLO POR LA AUSENCIA DE LAMINE YAMAL",
+   "engagement": 38864,
+   "published": "2026-12-05T06:49:37+00:00",
+   "url": "https://www.youtube.com/watch?v=Qs_pyqZ6mdA"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "MARTÍNEZ Might Be The Biggest Beneficiary Of Football’s Nostalgia #premierleague #martinez #chelsea",
+   "engagement": 14200,
+   "published": "2026-12-05T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7715537879421783317"
+  },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
@@ -275,78 +391,6 @@
    "engagement": 12300,
    "published": "2026-12-04T05:05:00+00:00",
    "url": "https://www.tiktok.com/@goallineshorts/video/7715142120843136277"
-  },
-  {
-   "platform": "youtube",
-   "source": "Albert Blaya Sensat",
-   "title": "Lo que NADIE ve del EXPERIMENTO de FLICK (Y va a cambiar al Barça)",
-   "engagement": 32293,
-   "published": "2026-12-03T18:37:57+00:00",
-   "url": "https://www.youtube.com/watch?v=gi4IBdHd0VU"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "NETO’s Disobedience Might Be The Best Tactical Decision Of Chelsea’s Season #premierleague #chelsea #estevao #xabialonso",
-   "engagement": 88800,
-   "published": "2026-12-03T18:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7715084481798933780"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "Who even is Jason Wilcox the guy Manchester United just sacked #5MinutePlus",
-   "engagement": 42100,
-   "published": "2026-12-03T17:30:04+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7715131320799677710"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "RUEGAN A ARAUJO QUE FICHE YA POR EL LIVERPOOL | QUÉ DIFERENCIA DE AFICIÓN CON EL BARCELONISMO",
-   "engagement": 35649,
-   "published": "2026-12-03T16:18:33+00:00",
-   "url": "https://www.youtube.com/watch?v=jv5xZLMF7j8"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "LAMINE YAMAL LESIONADO, NO VOLVERÁ HASTA 2027 | A GANAR POR LAMINE LOS 5 PARTIDOS QUE QUEDAN DE 2026",
-   "engagement": 57619,
-   "published": "2026-12-03T14:41:40+00:00",
-   "url": "https://www.youtube.com/watch?v=uoCR3fH8Gys"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "POCHETTINO Found The Politest Way To Question His Players’ Football IQ #premierleague #manchesterunited #shaw",
-   "engagement": 8875,
-   "published": "2026-12-03T14:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7715040685031787794"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "Moments that changed football history forever #5MinutePlus",
-   "engagement": 27900,
-   "published": "2026-12-03T12:09:11+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7715048630893251853"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "Moments that changed a players career forever #5MinutePlus",
-   "engagement": 128800,
-   "published": "2026-12-03T07:54:22+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7714982658861829390"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "BRUNO Found A Loophole In Pochettino’s Starting XI #premierleague #brunofernandes #manchesterunited",
-   "engagement": 131400,
-   "published": "2026-12-03T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7714870199563980052"
   }
  ]
 }
