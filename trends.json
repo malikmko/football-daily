@@ -1,109 +1,33 @@
 {
- "generated": "2026-12-06T04:13:35+00:00",
+ "generated": "2026-12-07T04:13:32+00:00",
  "window_hours": 48,
  "counts": {
-  "youtube": 6,
-  "tiktok": 12
+  "tiktok": 15,
+  "youtube": 5
  },
  "top_terms": [
   [
-   "barça",
-   4
+   "minuteplus",
+   5
   ],
   [
-   "minuteplus",
-   3
+   "barça",
+   4
   ],
   [
    "might",
    3
   ],
   [
-   "adeyemi",
-   2
-  ],
-  [
    "liverpool",
    2
   ],
   [
-   "fichado",
-   1
-  ],
-  [
-   "xavi",
-   1
-  ],
-  [
-   "hubiera",
-   1
-  ],
-  [
-   "esto",
-   1
-  ],
-  [
-   "pasado",
-   1
-  ],
-  [
-   "flick",
-   1
-  ],
-  [
-   "necesitamos",
-   1
-  ],
-  [
-   "calma",
-   1
-  ],
-  [
-   "karim",
-   1
-  ],
-  [
-   "masia",
-   1
-  ],
-  [
-   "haaland",
-   1
-  ],
-  [
-   "gabriel",
-   1
-  ],
-  [
-   "white",
-   1
-  ],
-  [
-   "praised",
-   1
-  ],
-  [
-   "striker",
-   1
-  ],
-  [
-   "playmaker",
-   1
-  ],
-  [
-   "arsenal",
-   1
-  ],
-  [
-   "show",
-   1
+   "city",
+   2
   ],
   [
    "brutal",
-   1
-  ],
-  [
-   "doblete",
    1
   ],
   [
@@ -111,19 +35,11 @@
    1
   ],
   [
-   "clave",
+   "doblete",
    1
   ],
   [
-   "raphinha",
-   1
-  ],
-  [
-   "difícil",
-   1
-  ],
-  [
-   "goleada",
+   "adeyemi",
    1
   ],
   [
@@ -131,27 +47,27 @@
    1
   ],
   [
-   "solo",
+   "goleada",
+   1
+  ],
+  [
+   "clave",
+   1
+  ],
+  [
+   "difícil",
+   1
+  ],
+  [
+   "raphinha",
+   1
+  ],
+  [
+   "show",
    1
   ],
   [
    "yamal",
-   1
-  ],
-  [
-   "celta",
-   1
-  ],
-  [
-   "ausencia",
-   1
-  ],
-  [
-   "alto",
-   1
-  ],
-  [
-   "riesgo",
    1
   ],
   [
@@ -163,11 +79,31 @@
    1
   ],
   [
-   "nadie",
+   "riesgo",
+   1
+  ],
+  [
+   "alto",
+   1
+  ],
+  [
+   "celta",
+   1
+  ],
+  [
+   "ausencia",
+   1
+  ],
+  [
+   "solo",
    1
   ],
   [
    "jugar",
+   1
+  ],
+  [
+   "nadie",
    1
   ],
   [
@@ -179,11 +115,7 @@
    1
   ],
   [
-   "dalot",
-   1
-  ],
-  [
-   "playmaking",
+   "angry",
    1
   ],
   [
@@ -191,15 +123,19 @@
    1
   ],
   [
+   "playmaking",
+   1
+  ],
+  [
    "bruno",
    1
   ],
   [
-   "ability",
+   "dalot",
    1
   ],
   [
-   "angry",
+   "ability",
    1
   ],
   [
@@ -231,7 +167,15 @@
    1
   ],
   [
+   "mbeumo",
+   1
+  ],
+  [
    "spectators",
+   1
+  ],
+  [
+   "england",
    1
   ],
   [
@@ -239,15 +183,143 @@
    1
   ],
   [
-   "mbeumo",
+   "expensive",
    1
   ],
   [
-   "expensive",
+   "martínez",
+   1
+  ],
+  [
+   "nostalgia",
+   1
+  ],
+  [
+   "beneficiary",
+   1
+  ],
+  [
+   "zaragoza",
+   1
+  ],
+  [
+   "hasta",
+   1
+  ],
+  [
+   "baja",
+   1
+  ],
+  [
+   "final",
+   1
+  ],
+  [
+   "resistir",
+   1
+  ],
+  [
+   "pedri",
+   1
+  ],
+  [
+   "málaga",
+   1
+  ],
+  [
+   "reacciono",
+   1
+  ],
+  [
+   "trampas",
+   1
+  ],
+  [
+   "estallo",
+   1
+  ],
+  [
+   "está",
+   1
+  ],
+  [
+   "patxi",
    1
   ]
  ],
  "items": [
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Fans that raged against their own team #5MinutePlus",
+   "engagement": 14700,
+   "published": "2026-12-06T22:55:05+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7716328310044757278"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "PEDRI BAJA CONTRA EL CITY, MÁLAGA Y ZARAGOZA | ¡HAY QUE RESISTIR HASTA FINAL DE AÑO!",
+   "engagement": 17307,
+   "published": "2026-12-06T20:42:15+00:00",
+   "url": "https://www.youtube.com/watch?v=LwjUrWTJZWI"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "RAYA Might Have To Share His Salary With The Woodwork #premierleague #arsenal #tottenham",
+   "engagement": 29400,
+   "published": "2026-12-06T19:40:14+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7716278133820837140"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "¡EL TRAMPAS EMPATA vs ATHLETIC (1-1) Y YA ESTÁ A 8 DEL BARÇA! | REACCIONO Y ESTALLO CON MI TIO PATXI",
+   "engagement": 65584,
+   "published": "2026-12-06T18:57:45+00:00",
+   "url": "https://www.youtube.com/watch?v=SidIDYxPK30"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Fans that caused their own teams match to get called off #5MinutePlus",
+   "engagement": 6979,
+   "published": "2026-12-06T16:25:03+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7716227746568932621"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "CAICEDO Is Slowly Making That Prime Kanté Comparison Less Ridiculous #premierleague #chelsea #liverpool #caicedo",
+   "engagement": 56600,
+   "published": "2026-12-06T15:20:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7716204922907151668"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "CITY’s Defenders Are Becoming The Premier League’s Most Creative Attacking Trio #premierleague #mancity #haaland",
+   "engagement": 11400,
+   "published": "2026-12-06T11:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7716129723704806657"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Football fans who attacked their own players #5MinutePlus",
+   "engagement": 42200,
+   "published": "2026-12-06T10:57:19+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7716143112988396814"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "BARCOLA’s Biggest Enemy Against Chelsea Was His Own Temper #premierleague #chelsea #liverpool #barcola",
+   "engagement": 53800,
+   "published": "2026-12-06T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7715931163860241685"
+  },
   {
    "platform": "youtube",
    "source": "Míster Seitán",
@@ -335,62 +407,6 @@
    "engagement": 14200,
    "published": "2026-12-05T05:05:00+00:00",
    "url": "https://www.tiktok.com/@goallineshorts/video/7715537879421783317"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "That’s What Makes Haaland Different #premierleague #haaland",
-   "engagement": 10300,
-   "published": "2026-12-04T18:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7715474442943466772"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "EVERYONE Praised Gabriel — But Look At What Ben White Did #premierleague #arsenal #benwhite #gabriel",
-   "engagement": 4332,
-   "published": "2026-12-04T14:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7715425627343424774"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "ESTO ES LO QUE HUBIERA PASADO SI EL BARÇA NO HUBIERA FICHADO A XAVI Y FLICK",
-   "engagement": 31688,
-   "published": "2026-12-04T13:00:01+00:00",
-   "url": "https://www.youtube.com/watch?v=it7qQrqBZgQ"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "Players who were stuck on the bench but then became unstoppable #5MinutePlus",
-   "engagement": 56700,
-   "published": "2026-12-04T12:18:40+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7715422164333153549"
-  },
-  {
-   "platform": "youtube",
-   "source": "Albert Blaya Sensat",
-   "title": "La MASIA nunca había sacado un jugador ASÍ",
-   "engagement": 19716,
-   "published": "2026-12-04T11:25:44+00:00",
-   "url": "https://www.youtube.com/watch?v=Vps5RGudjqo"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "HAY QUE IR CON CALMA CON ADEYEMI PERO... ¡TE NECESITAMOS KARIM!",
-   "engagement": 29644,
-   "published": "2026-12-04T10:11:42+00:00",
-   "url": "https://www.youtube.com/watch?v=ZFMGBiEYLyI"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "ARSENAL’s Striker Problem Might Actually Be Their Playmaker #premierleague #arsenal",
-   "engagement": 12300,
-   "published": "2026-12-04T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7715142120843136277"
   }
  ]
 }
