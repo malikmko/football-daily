@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T04:13:32+00:00",
+ "generated": "2026-12-08T04:09:33+00:00",
  "window_hours": 48,
  "counts": {
-  "tiktok": 15,
+  "tiktok": 12,
   "youtube": 5
  },
  "top_terms": [
@@ -11,199 +11,35 @@
    5
   ],
   [
-   "barça",
-   4
-  ],
-  [
-   "might",
-   3
-  ],
-  [
-   "liverpool",
-   2
-  ],
-  [
    "city",
    2
   ],
   [
-   "brutal",
+   "barça",
+   2
+  ],
+  [
+   "está",
+   2
+  ],
+  [
+   "slowly",
+   2
+  ],
+  [
+   "becoming",
+   2
+  ],
+  [
+   "flick",
+   2
+  ],
+  [
+   "resistir",
    1
   ],
   [
-   "escenario",
-   1
-  ],
-  [
-   "doblete",
-   1
-  ],
-  [
-   "adeyemi",
-   1
-  ],
-  [
-   "gavi",
-   1
-  ],
-  [
-   "goleada",
-   1
-  ],
-  [
-   "clave",
-   1
-  ],
-  [
-   "difícil",
-   1
-  ],
-  [
-   "raphinha",
-   1
-  ],
-  [
-   "show",
-   1
-  ],
-  [
-   "yamal",
-   1
-  ],
-  [
-   "partido",
-   1
-  ],
-  [
-   "lamine",
-   1
-  ],
-  [
-   "riesgo",
-   1
-  ],
-  [
-   "alto",
-   1
-  ],
-  [
-   "celta",
-   1
-  ],
-  [
-   "ausencia",
-   1
-  ],
-  [
-   "solo",
-   1
-  ],
-  [
-   "jugar",
-   1
-  ],
-  [
-   "nadie",
-   1
-  ],
-  [
-   "people",
-   1
-  ],
-  [
-   "somehow",
-   1
-  ],
-  [
-   "angry",
-   1
-  ],
-  [
-   "activated",
-   1
-  ],
-  [
-   "playmaking",
-   1
-  ],
-  [
-   "bruno",
-   1
-  ],
-  [
-   "dalot",
-   1
-  ],
-  [
-   "ability",
-   1
-  ],
-  [
-   "estêvão",
-   1
-  ],
-  [
-   "mannequin",
-   1
-  ],
-  [
-   "training",
-   1
-  ],
-  [
-   "captain",
-   1
-  ],
-  [
-   "lose",
-   1
-  ],
-  [
-   "lifelines",
-   1
-  ],
-  [
-   "managed",
-   1
-  ],
-  [
-   "mbeumo",
-   1
-  ],
-  [
-   "spectators",
-   1
-  ],
-  [
-   "england",
-   1
-  ],
-  [
-   "cunha",
-   1
-  ],
-  [
-   "expensive",
-   1
-  ],
-  [
-   "martínez",
-   1
-  ],
-  [
-   "nostalgia",
-   1
-  ],
-  [
-   "beneficiary",
-   1
-  ],
-  [
-   "zaragoza",
-   1
-  ],
-  [
-   "hasta",
+   "málaga",
    1
   ],
   [
@@ -215,7 +51,7 @@
    1
   ],
   [
-   "resistir",
+   "zaragoza",
    1
   ],
   [
@@ -223,7 +59,7 @@
    1
   ],
   [
-   "málaga",
+   "hasta",
    1
   ],
   [
@@ -239,15 +75,243 @@
    1
   ],
   [
-   "está",
+   "athletic",
+   1
+  ],
+  [
+   "empata",
    1
   ],
   [
    "patxi",
    1
+  ],
+  [
+   "might",
+   1
+  ],
+  [
+   "salary",
+   1
+  ],
+  [
+   "raya",
+   1
+  ],
+  [
+   "woodwork",
+   1
+  ],
+  [
+   "share",
+   1
+  ],
+  [
+   "caicedo",
+   1
+  ],
+  [
+   "ridiculous",
+   1
+  ],
+  [
+   "prime",
+   1
+  ],
+  [
+   "comparison",
+   1
+  ],
+  [
+   "making",
+   1
+  ],
+  [
+   "less",
+   1
+  ],
+  [
+   "kanté",
+   1
+  ],
+  [
+   "league",
+   1
+  ],
+  [
+   "attacking",
+   1
+  ],
+  [
+   "defenders",
+   1
+  ],
+  [
+   "trio",
+   1
+  ],
+  [
+   "premier",
+   1
+  ],
+  [
+   "creative",
+   1
+  ],
+  [
+   "chelsea",
+   1
+  ],
+  [
+   "enemy",
+   1
+  ],
+  [
+   "barcola",
+   1
+  ],
+  [
+   "temper",
+   1
+  ],
+  [
+   "actitud",
+   1
+  ],
+  [
+   "enamora",
+   1
+  ],
+  [
+   "encanta",
+   1
+  ],
+  [
+   "juego",
+   1
+  ],
+  [
+   "compromiso",
+   1
+  ],
+  [
+   "ancelotti",
+   1
+  ],
+  [
+   "mourinho",
+   1
+  ],
+  [
+   "aportando",
+   1
+  ],
+  [
+   "fútbol",
+   1
+  ],
+  [
+   "peor",
+   1
+  ],
+  [
+   "todos",
+   1
+  ],
+  [
+   "madrid",
+   1
+  ],
+  [
+   "ataque",
+   1
+  ],
+  [
+   "tried",
+   1
+  ],
+  [
+   "spurs",
+   1
+  ],
+  [
+   "gabriel",
+   1
+  ],
+  [
+   "provoke",
+   1
+  ],
+  [
+   "rules",
+   1
   ]
  ],
  "items": [
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "SPURS Fans Tried To Provoke Gabriel #premierleague #arsenal #gabriel",
+   "engagement": 33600,
+   "published": "2026-12-07T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7716599350498954517"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Players who clubs tried to get rid of but then ended up becoming their best players #5MinutePlus",
+   "engagement": 190200,
+   "published": "2026-12-07T17:56:21+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7716622247645039885"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "EL JUEGO DEL BARÇA DE FLICK ENCANTA, PERO LO QUE MÁS ENAMORA ES LA ACTITUD Y COMPROMISO",
+   "engagement": 29872,
+   "published": "2026-12-07T16:00:56+00:00",
+   "url": "https://www.youtube.com/watch?v=N-wUUDnJ12M"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "MAGUIRE Found A Loophole In The Rules #premierleague #manchesterunited #maguire",
+   "engagement": 23000,
+   "published": "2026-12-07T14:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7716531873769475349"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "EL MADRID DE MOURINHO PEOR QUE TODOS LOS MADRID DE ANCELOTTI | ¿QUÉ FÚTBOL ESTÁ APORTANDO MOURINHO?",
+   "engagement": 45825,
+   "published": "2026-12-07T14:03:17+00:00",
+   "url": "https://www.youtube.com/watch?v=jsGLfVNw5yo"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Football players who transformed into the worlds best managers #5MinutePlus",
+   "engagement": 42800,
+   "published": "2026-12-07T12:37:44+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7716540263824395551"
+  },
+  {
+   "platform": "youtube",
+   "source": "Albert Blaya Sensat",
+   "title": "El ATAQUE de FLICK se basa en una sola cosa",
+   "engagement": 12201,
+   "published": "2026-12-07T11:44:09+00:00",
+   "url": "https://www.youtube.com/watch?v=x-TG-rjwuz0"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "EMEGHA Is Slowly Becoming Liverpool’s Most Annoying Opponent #premierleague #chelsea #emegha #liverpool",
+   "engagement": 114600,
+   "published": "2026-12-07T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7716286167179676948"
+  },
   {
    "platform": "tiktok",
    "source": "@ahmedsgoal",
@@ -319,94 +383,6 @@
    "engagement": 53800,
    "published": "2026-12-06T05:05:00+00:00",
    "url": "https://www.tiktok.com/@goallineshorts/video/7715931163860241685"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "BRUTAL BARÇA GOLEADA EN DIFÍCIL ESCENARIO | GOL CLAVE DE GAVI | SHOW ADEYEMI | DOBLETE DE RAPHINHA",
-   "engagement": 31367,
-   "published": "2026-12-05T23:32:14+00:00",
-   "url": "https://www.youtube.com/watch?v=ziZ-S3PCLSU"
-  },
-  {
-   "platform": "youtube",
-   "source": "Albert Blaya Sensat",
-   "title": "Nadie puede JUGAR contra este BARÇA",
-   "engagement": 4986,
-   "published": "2026-12-05T23:11:29+00:00",
-   "url": "https://www.youtube.com/watch?v=Ly-mB3erPLU"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "football fans who stopped their own teams matches from happening",
-   "engagement": 52500,
-   "published": "2026-12-05T21:50:20+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7715940558568525086"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "BRUNO Was So Angry He Somehow Activated Dalot’s Playmaking Ability #premierleague #manchesterunited #brunofernandes",
-   "engagement": 31200,
-   "published": "2026-12-05T19:31:06+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7715904697588141333"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "People who made money in the craziest ways bought a football club then completely transformed it #5MinutePlus",
-   "engagement": 53700,
-   "published": "2026-12-05T17:59:05+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7715880929436126477"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "ESTÊVÃO Made Liverpool’s Captain Look Like A Training Mannequin #premierleague #chelsea #liverpool #estevao",
-   "engagement": 14000,
-   "published": "2026-12-05T17:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7715858442094660885"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "LIVERPOOL Got Two Lifelines From VAR And Still Managed To Lose #premierleague #chelsea #liverpool",
-   "engagement": 48300,
-   "published": "2026-12-05T15:12:53+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7715838174165077269"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "Football players who transformed into the worlds most wanted managers #5MinutePlus",
-   "engagement": 161000,
-   "published": "2026-12-05T13:00:32+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7715803956558957855"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "CUNHA And Mbeumo Might Be The Most Expensive Spectators In England #premierleague #manchesterunited #pochettino",
-   "engagement": 30100,
-   "published": "2026-12-05T10:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7715752852127223060"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "BARÇA vs CELTA | PARTIDO DE ALTO RIESGO, Y NO SOLO POR LA AUSENCIA DE LAMINE YAMAL",
-   "engagement": 38864,
-   "published": "2026-12-05T06:49:37+00:00",
-   "url": "https://www.youtube.com/watch?v=Qs_pyqZ6mdA"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "MARTÍNEZ Might Be The Biggest Beneficiary Of Football’s Nostalgia #premierleague #martinez #chelsea",
-   "engagement": 14200,
-   "published": "2026-12-05T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7715537879421783317"
   }
  ]
 }
