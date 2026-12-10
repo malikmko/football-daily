@@ -1,45 +1,105 @@
 {
- "generated": "2026-12-09T04:09:40+00:00",
+ "generated": "2026-12-10T04:11:02+00:00",
  "window_hours": 24,
  "counts": {
-  "tiktok": 6,
-  "youtube": 2
+  "tiktok": 8,
+  "youtube": 3
  },
  "top_terms": [
   [
-   "city",
+   "minuteplus",
+   3
+  ],
+  [
+   "wrong",
    2
+  ],
+  [
+   "manera",
+   1
+  ],
+  [
+   "athletic",
+   1
+  ],
+  [
+   "exigiéndoles",
+   1
+  ],
+  [
+   "humilla",
+   1
+  ],
+  [
+   "ridículo",
+   1
+  ],
+  [
+   "hacer",
+   1
+  ],
+  [
+   "vídeo",
+   1
+  ],
+  [
+   "respeto",
+   1
+  ],
+  [
+   "trampas",
+   1
+  ],
+  [
+   "gerard",
+   1
+  ],
+  [
+   "buena",
+   1
+  ],
+  [
+   "meme",
+   1
+  ],
+  [
+   "consolidado",
+   1
+  ],
+  [
+   "noche",
+   1
+  ],
+  [
+   "martín",
+   1
+  ],
+  [
+   "jugador",
+   1
+  ],
+  [
+   "sino",
+   1
+  ],
+  [
+   "derrotó",
+   1
+  ],
+  [
+   "city",
+   1
   ],
   [
    "barça",
-   2
-  ],
-  [
-   "minuteplus",
-   2
-  ],
-  [
-   "arsenal",
-   2
-  ],
-  [
-   "raphinha",
    1
   ],
   [
-   "firma",
+   "teams",
    1
   ],
   [
-   "sensacional",
-   1
-  ],
-  [
-   "liderato",
-   1
-  ],
-  [
-   "victoria",
+   "league",
    1
   ],
   [
@@ -47,95 +107,79 @@
    1
   ],
   [
-   "aguanta",
+   "missed",
    1
   ],
   [
-   "finales",
+   "madrid",
    1
   ],
   [
-   "todo",
+   "arteta",
    1
   ],
   [
-   "haaland",
+   "tzolis",
    1
   ],
   [
-   "revenge",
+   "believe",
    1
   ],
   [
-   "personal",
+   "couldn't",
    1
   ],
   [
-   "absolutely",
+   "until",
    1
   ],
   [
-   "post",
+   "mbappé",
    1
   ],
   [
-   "lammens",
+   "konsa",
    1
   ],
   [
-   "forgot",
+   "brilliant",
    1
   ],
   [
-   "possible",
+   "played",
    1
   ],
   [
-   "legs",
+   "mason",
    1
   ],
   [
-   "courtois",
+   "mount",
    1
   ],
   [
-   "arts",
+   "bruno",
    1
   ],
   [
-   "dark",
+   "keane",
    1
   ],
   [
-   "already",
+   "proved",
    1
   ],
   [
-   "preparing",
+   "apologised",
    1
   ],
   [
-   "intelligent",
+   "szoboszlai",
    1
   ],
   [
-   "offside",
-   1
-  ],
-  [
-   "keeps",
-   1
-  ],
-  [
-   "rule",
-   1
-  ],
-  [
-   "forgetting",
-   1
-  ],
-  [
-   "footballer",
+   "chelsea",
    1
   ]
  ],
@@ -143,66 +187,90 @@
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "HAALAND’s Post-Match Revenge Was Absolutely Personal #premierleague #championsleague #haaland #mancity #barcelona",
-   "engagement": 9925,
-   "published": "2026-12-09T02:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7717084809507474694"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "BARÇA 2-1 CITY | ¡RAPHINHA FIRMA LA VICTORIA Y LIDERATO DE CHAMPIONS DE UN BARÇA SENSACIONAL!",
-   "engagement": 43075,
-   "published": "2026-12-08T22:57:22+00:00",
-   "url": "https://www.youtube.com/watch?v=9joOvYV512c"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "LAMMENS Forgot How To Use His Legs At The Worst Possible Moment #championsleague #manchesterunited #lammens",
-   "engagement": 11800,
-   "published": "2026-12-08T22:53:32+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7717070053258071303"
+   "title": "ARTETA Couldn't Believe What Tzolis Missed Against Real Madrid #premierleague #arsenal #tzolis",
+   "engagement": 5005,
+   "published": "2026-12-10T02:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7717454515422711060"
   },
   {
    "platform": "tiktok",
    "source": "@ahmedsgoal",
-   "title": "Players who went from being unknown to outperforming the best players in the world #5MinutePlus",
-   "engagement": 5117,
-   "published": "2026-12-08T22:32:29+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7717064697278680350"
+   "title": "Teams that had the craziest champions league runs #5MinutePlus",
+   "engagement": 20800,
+   "published": "2026-12-10T00:39:05+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7717468308391431438"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "COURTOIS Is Already Preparing For Arsenal’s Dark Arts #arsenal #realmadrid #championsleague",
-   "engagement": 8078,
-   "published": "2026-12-08T18:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7716961503928241415"
+   "title": "KONSA Had Been Brilliant Until He Met Mbappé #arsenal #realmadrid #mbappe",
+   "engagement": 4906,
+   "published": "2026-12-09T22:44:41+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7717438941967879444"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "MASON MOUNT Just Played His Best Game For Man Utd #premierleague #manchesterunited #mount",
+   "engagement": 5398,
+   "published": "2026-12-09T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7717321772588125458"
   },
   {
    "platform": "tiktok",
    "source": "@ahmedsgoal",
-   "title": "Football clubs that were bought just for advertising but ended up becoming one of the best #5MinutePlus",
-   "engagement": 173100,
-   "published": "2026-12-08T16:55:26+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7716977729123437838"
+   "title": "Football players who got relegated but then helped their new team win the Champions League #5MinutePlus",
+   "engagement": 274000,
+   "published": "2026-12-09T17:19:18+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7717355055564819726"
   },
   {
    "platform": "youtube",
    "source": "Míster Seitán",
-   "title": "BARÇA vs CITY | ¡CON TODO A POR LAS 4 FINALES DE 2026! ¡AGUANTA EQUIPO!",
-   "engagement": 53826,
-   "published": "2026-12-08T09:35:35+00:00",
-   "url": "https://www.youtube.com/watch?v=zeu_YfMFowQ"
+   "title": "EL ATHLETIC HUMILLA AL TRAMPAS EXIGIÉNDOLES RESPETO CON UN VÍDEO | QUÉ MANERA DE HACER EL RIDÍCULO",
+   "engagement": 46789,
+   "published": "2026-12-09T16:54:35+00:00",
+   "url": "https://www.youtube.com/watch?v=giPBWc3lFTI"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "GERARD MARTÍN YA NO ES EL MEME DE UNA BUENA NOCHE, SINO UN JUGADOR CONSOLIDADO",
+   "engagement": 39689,
+   "published": "2026-12-09T14:20:55+00:00",
+   "url": "https://www.youtube.com/watch?v=ReKcYra46IQ"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "ARSENAL’s Most “Intelligent” Footballer Keeps Forgetting The Offside Rule #premierleague #arsenal #havertz",
-   "engagement": 6342,
-   "published": "2026-12-08T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7716637317296852276"
+   "title": "BRUNO Just Proved Roy Keane Wrong #premierleague #manchesterunited #brunofernandes",
+   "engagement": 7181,
+   "published": "2026-12-09T14:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7717289061848747270"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Football coaches who used to work regular jobs before becoming in charge of the biggest teams #5MinutePlus",
+   "engagement": 339300,
+   "published": "2026-12-09T13:44:25+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7717299662645988622"
+  },
+  {
+   "platform": "youtube",
+   "source": "Albert Blaya Sensat",
+   "title": "Así el BARÇA DERROTÓ al CITY (el tercer hombre)",
+   "engagement": 21723,
+   "published": "2026-12-09T11:35:47+00:00",
+   "url": "https://www.youtube.com/watch?v=SIyfpoTmwQE"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "SZOBOSZLAI Apologised For The Wrong Things After Chelsea #premierleague #liverpool #szoboszlai",
+   "engagement": 8682,
+   "published": "2026-12-09T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7717085474614988039"
   }
  ]
 }
