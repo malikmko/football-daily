@@ -1,93 +1,29 @@
 {
- "generated": "2026-12-10T04:11:02+00:00",
+ "generated": "2026-12-11T04:01:52+00:00",
  "window_hours": 24,
  "counts": {
-  "tiktok": 8,
-  "youtube": 3
+  "tiktok": 4,
+  "youtube": 2
  },
  "top_terms": [
   [
-   "minuteplus",
+   "arsenal",
    3
   ],
   [
-   "wrong",
+   "trampas",
    2
   ],
   [
-   "manera",
+   "solo",
+   2
+  ],
+  [
+   "champions",
    1
   ],
   [
-   "athletic",
-   1
-  ],
-  [
-   "exigiéndoles",
-   1
-  ],
-  [
-   "humilla",
-   1
-  ],
-  [
-   "ridículo",
-   1
-  ],
-  [
-   "hacer",
-   1
-  ],
-  [
-   "vídeo",
-   1
-  ],
-  [
-   "respeto",
-   1
-  ],
-  [
-   "trampas",
-   1
-  ],
-  [
-   "gerard",
-   1
-  ],
-  [
-   "buena",
-   1
-  ],
-  [
-   "meme",
-   1
-  ],
-  [
-   "consolidado",
-   1
-  ],
-  [
-   "noche",
-   1
-  ],
-  [
-   "martín",
-   1
-  ],
-  [
-   "jugador",
-   1
-  ],
-  [
-   "sino",
-   1
-  ],
-  [
-   "derrotó",
-   1
-  ],
-  [
-   "city",
+   "cuartos",
    1
   ],
   [
@@ -95,51 +31,59 @@
    1
   ],
   [
-   "teams",
+   "evitar",
    1
   ],
   [
-   "league",
+   "uefa",
    1
   ],
   [
-   "champions",
+   "pedimos",
    1
   ],
   [
-   "missed",
+   "puede",
    1
   ],
   [
-   "madrid",
+   "otra",
    1
   ],
   [
-   "arteta",
+   "falta",
    1
   ],
   [
-   "tzolis",
+   "encaja",
    1
   ],
   [
-   "believe",
+   "goles",
    1
   ],
   [
-   "couldn't",
+   "faltas",
    1
   ],
   [
-   "until",
+   "gana",
    1
   ],
   [
-   "mbappé",
+   "intensidad",
    1
   ],
   [
-   "konsa",
+   "routine",
+   1
+  ],
+  [
+   "corner",
+   1
+  ],
+  [
+   "courtois",
    1
   ],
   [
@@ -147,39 +91,75 @@
    1
   ],
   [
-   "played",
+   "outsmarted",
    1
   ],
   [
-   "mason",
+   "pain",
    1
   ],
   [
-   "mount",
+   "couldn't",
    1
   ],
   [
-   "bruno",
+   "mbappé",
    1
   ],
   [
-   "keane",
+   "hide",
    1
   ],
   [
-   "proved",
+   "henry",
    1
   ],
   [
-   "apologised",
+   "don't",
    1
   ],
   [
-   "szoboszlai",
+   "liverpool",
    1
   ],
   [
-   "chelsea",
+   "protect",
+   1
+  ],
+  [
+   "lead",
+   1
+  ],
+  [
+   "know",
+   1
+  ],
+  [
+   "iraola",
+   1
+  ],
+  [
+   "dembélé",
+   1
+  ],
+  [
+   "barcelona",
+   1
+  ],
+  [
+   "ritual",
+   1
+  ],
+  [
+   "captain",
+   1
+  ],
+  [
+   "ballon",
+   1
+  ],
+  [
+   "using",
    1
   ]
  ],
@@ -187,90 +167,50 @@
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "ARTETA Couldn't Believe What Tzolis Missed Against Real Madrid #premierleague #arsenal #tzolis",
-   "engagement": 5005,
-   "published": "2026-12-10T02:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7717454515422711060"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "Teams that had the craziest champions league runs #5MinutePlus",
-   "engagement": 20800,
-   "published": "2026-12-10T00:39:05+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7717468308391431438"
+   "title": "ARSENAL Outsmarted Courtois With A Brilliant Corner Routine #premierleague #championsleague #arsenal #gabriel",
+   "engagement": 15700,
+   "published": "2026-12-10T22:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7717772818603134216"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "KONSA Had Been Brilliant Until He Met Mbappé #arsenal #realmadrid #mbappe",
-   "engagement": 4906,
-   "published": "2026-12-09T22:44:41+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7717438941967879444"
+   "title": "HENRY Couldn't Hide His Pain After What Mbappé Did To Arsenal #realmadrid #arsenal #championsleague",
+   "engagement": 5450,
+   "published": "2026-12-10T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7717694143992007954"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "MASON MOUNT Just Played His Best Game For Man Utd #premierleague #manchesterunited #mount",
-   "engagement": 5398,
-   "published": "2026-12-09T18:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7717321772588125458"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "Football players who got relegated but then helped their new team win the Champions League #5MinutePlus",
-   "engagement": 274000,
-   "published": "2026-12-09T17:19:18+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7717355055564819726"
+   "title": "IRAOLA's Liverpool Don't Know How To Protect A Lead #premierleague #liverpool",
+   "engagement": 5027,
+   "published": "2026-12-10T14:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7717650071508094214"
   },
   {
    "platform": "youtube",
    "source": "Míster Seitán",
-   "title": "EL ATHLETIC HUMILLA AL TRAMPAS EXIGIÉNDOLES RESPETO CON UN VÍDEO | QUÉ MANERA DE HACER EL RIDÍCULO",
-   "engagement": 46789,
-   "published": "2026-12-09T16:54:35+00:00",
-   "url": "https://www.youtube.com/watch?v=giPBWc3lFTI"
+   "title": "SOLO EL BARÇA PUEDE EVITAR OTRA CHAMPIONS DEL TRAMPAS | UEFA PEDIMOS UN BARÇA - TRAMPAS EN CUARTOS",
+   "engagement": 53544,
+   "published": "2026-12-10T13:45:35+00:00",
+   "url": "https://www.youtube.com/watch?v=UYpkETOPINQ"
   },
   {
    "platform": "youtube",
    "source": "Míster Seitán",
-   "title": "GERARD MARTÍN YA NO ES EL MEME DE UNA BUENA NOCHE, SINO UN JUGADOR CONSOLIDADO",
-   "engagement": 39689,
-   "published": "2026-12-09T14:20:55+00:00",
-   "url": "https://www.youtube.com/watch?v=ReKcYra46IQ"
+   "title": "ARSENAL 2-4 TRAMPAS | ¡EL TRAMPAS GANA PERO ENCAJA DOS GOLES Y LE FALTA INTENSIDAD SOLO 4 FALTAS!",
+   "engagement": 51678,
+   "published": "2026-12-10T11:05:05+00:00",
+   "url": "https://www.youtube.com/watch?v=2e51F4EkT0w"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "BRUNO Just Proved Roy Keane Wrong #premierleague #manchesterunited #brunofernandes",
-   "engagement": 7181,
-   "published": "2026-12-09T14:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7717289061848747270"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "Football coaches who used to work regular jobs before becoming in charge of the biggest teams #5MinutePlus",
-   "engagement": 339300,
-   "published": "2026-12-09T13:44:25+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7717299662645988622"
-  },
-  {
-   "platform": "youtube",
-   "source": "Albert Blaya Sensat",
-   "title": "Así el BARÇA DERROTÓ al CITY (el tercer hombre)",
-   "engagement": 21723,
-   "published": "2026-12-09T11:35:47+00:00",
-   "url": "https://www.youtube.com/watch?v=SIyfpoTmwQE"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "SZOBOSZLAI Apologised For The Wrong Things After Chelsea #premierleague #liverpool #szoboszlai",
-   "engagement": 8682,
-   "published": "2026-12-09T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7717085474614988039"
+   "title": "BARCELONA's Captain Is Using Dembélé's Ballon d'Or Ritual #barcelona #raphinha",
+   "engagement": 19000,
+   "published": "2026-12-10T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7717455032009936134"
   }
  ]
 }
