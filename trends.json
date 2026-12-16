@@ -1,121 +1,129 @@
 {
- "generated": "2026-12-14T04:07:01+00:00",
+ "generated": "2026-12-16T04:03:28+00:00",
  "window_hours": 24,
  "counts": {
-  "tiktok": 7,
-  "youtube": 1
+  "youtube": 2,
+  "tiktok": 3
  },
  "top_terms": [
   [
-   "minuteplus",
+   "zaragoza",
    2
   ],
   [
-   "historia",
-   1
-  ],
-  [
-   "trampismo",
-   1
-  ],
-  [
-   "méritos",
-   1
-  ],
-  [
-   "incapaz",
-   1
-  ],
-  [
    "barça",
+   2
+  ],
+  [
+   "ferrer",
    1
   ],
   [
-   "haciendo",
+   "rival",
    1
   ],
   [
-   "reconocer",
+   "golea",
    1
   ],
   [
-   "coaches",
+   "carlos",
    1
   ],
   [
-   "doing",
+   "rivero",
    1
   ],
   [
-   "rice",
+   "chapi",
    1
   ],
   [
-   "havertz",
+   "desahogo",
    1
   ],
   [
-   "penalty",
+   "intolerable",
    1
   ],
   [
-   "heaven",
+   "juan",
    1
   ],
   [
-   "maguire",
+   "peligrosa",
    1
   ],
   [
-   "paid",
+   "ante",
    1
   ],
   [
-   "time",
+   "copa",
    1
   ],
   [
-   "price",
+   "partido",
    1
   ],
   [
-   "guimarães",
+   "único",
    1
   ],
   [
-   "camera",
+   "siempre",
    1
   ],
   [
-   "bruno",
+   "histórico",
    1
   ],
   [
-   "alisson",
+   "madrid",
    1
   ],
   [
-   "rescued",
+   "sulk",
    1
   ],
   [
-   "mistake",
+   "don't",
    1
   ],
   [
-   "araújo",
+   "race",
    1
   ],
   [
-   "baffling",
+   "subs",
    1
   ],
   [
-   "chiesa",
+   "instead",
    1
   ],
   [
-   "must",
+   "right",
+   1
+  ],
+  [
+   "white",
+   1
+  ],
+  [
+   "can't",
+   1
+  ],
+  [
+   "estêvão",
+   1
+  ],
+  [
+   "avoid",
+   1
+  ],
+  [
+   "hidden",
    1
   ],
   [
@@ -123,7 +131,11 @@
    1
   ],
   [
-   "secret",
+   "chelsea",
+   1
+  ],
+  [
+   "want",
    1
   ],
   [
@@ -133,68 +145,44 @@
  ],
  "items": [
   {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "LOOK What Rice Was Doing While Havertz Took The Penalty #premierleague #arsenal #declanrice",
-   "engagement": 10100,
-   "published": "2026-12-14T02:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7718936743059180821"
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "ZARAGOZA 0-3 BARÇA | BARÇA GOLEA A RIVAL INTOLERABLE | JUAN CARLOS RIVERO Y CHAPI FERRER (DESAHOGO)",
+   "engagement": 35590,
+   "published": "2026-12-15T23:18:43+00:00",
+   "url": "https://www.youtube.com/watch?v=spVKFZ4AREA"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "MAGUIRE Did It Again, And This Time Heaven Paid The Price #premierleague #manchesterunited #heaven #maguire",
-   "engagement": 8147,
-   "published": "2026-12-13T22:01:04+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7718912026109545749"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "Football players who made a promise to someone they lost and then kept it #5MinutePlus",
-   "engagement": 146300,
-   "published": "2026-12-13T21:49:47+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7718909090914684190"
+   "title": "REAL MADRID's Subs Don't Sulk, They Race Instead #realmadrid #laliga",
+   "engagement": 21100,
+   "published": "2026-12-15T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7719539292686814482"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "LOOK What Bruno Guimarães Said Into The Camera After His Goal #premierleague #arsenal #brunoguimaraes",
-   "engagement": 55400,
-   "published": "2026-12-13T16:52:50+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7718832598142684436"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@ahmedsgoal",
-   "title": "Coaches who were called failures but are proving everyone wrong #5MinutePlus",
-   "engagement": 72700,
-   "published": "2026-12-13T16:07:34+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7718820805089545485"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "ALISSON Made A Baffling Mistake, Araújo Rescued Him #premierleague #liverpool #araujo #barcelona",
-   "engagement": 8906,
-   "published": "2026-12-13T13:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7718759752318143762"
+   "title": "A RIGHT-BACK Just Can't Do That, But Ben White Did #premierleague #arsenal #benwhite",
+   "engagement": 52500,
+   "published": "2026-12-15T14:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7719494908213775624"
   },
   {
    "platform": "youtube",
    "source": "Míster Seitán",
-   "title": "EL BARÇA HACIENDO HISTORIA Y EL TRAMPISMO INCAPAZ DE RECONOCER LOS MÉRITOS DEL BARÇA",
-   "engagement": 51814,
-   "published": "2026-12-13T13:00:04+00:00",
-   "url": "https://www.youtube.com/watch?v=UJWt3u8Lw3w"
+   "title": "ZARAGOZA vs BARÇA | LA COPA A PARTIDO ÚNICO SIEMPRE ES PELIGROSA Y MÁS ANTE UN HISTÓRICO",
+   "engagement": 39577,
+   "published": "2026-12-15T13:27:29+00:00",
+   "url": "https://www.youtube.com/watch?v=rJ8ieyxjnk0"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "THERE Must Be A Secret Clause In Chiesa's Contract #premierleague #liverpool #chiesa #iraola",
-   "engagement": 55700,
-   "published": "2026-12-13T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7718548488396573972"
+   "title": "ESTÊVÃO's Contract Has A Hidden Clause Chelsea Want To Avoid #premierleague #estevao #chelsea",
+   "engagement": 4776,
+   "published": "2026-12-15T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7719248002010877190"
   }
  ]
 }
