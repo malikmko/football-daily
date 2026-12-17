@@ -1,89 +1,137 @@
 {
- "generated": "2026-12-16T04:03:28+00:00",
+ "generated": "2026-12-17T04:06:55+00:00",
  "window_hours": 24,
  "counts": {
-  "youtube": 2,
-  "tiktok": 3
+  "tiktok": 6,
+  "youtube": 2
  },
  "top_terms": [
   [
-   "zaragoza",
+   "nyoni",
    2
   ],
   [
-   "barça",
+   "scored",
    2
   ],
   [
-   "ferrer",
+   "gabriel",
    1
   ],
   [
-   "rival",
+   "argumentos",
    1
   ],
   [
-   "golea",
+   "jesús",
    1
   ],
   [
-   "carlos",
+   "lamine",
    1
   ],
   [
-   "rivero",
+   "raphinha",
    1
   ],
   [
-   "chapi",
+   "delantera",
    1
   ],
   [
-   "desahogo",
+   "calladitos",
    1
   ],
   [
-   "intolerable",
+   "recalificación",
    1
   ],
   [
-   "juan",
+   "europea",
    1
   ],
   [
-   "peligrosa",
+   "investiga",
    1
   ],
   [
-   "ante",
+   "todos",
    1
   ],
   [
-   "copa",
+   "ilegal",
    1
   ],
   [
-   "partido",
+   "posible",
    1
   ],
   [
-   "único",
+   "trampas",
    1
   ],
   [
-   "siempre",
+   "comisión",
    1
   ],
   [
-   "histórico",
+   "minuteplus",
    1
   ],
   [
-   "madrid",
+   "half",
    1
   ],
   [
-   "sulk",
+   "past",
+   1
+  ],
+  [
+   "went",
+   1
+  ],
+  [
+   "bournemouth",
+   1
+  ],
+  [
+   "strangest",
+   1
+  ],
+  [
+   "liverpool",
+   1
+  ],
+  [
+   "mcconnell",
+   1
+  ],
+  [
+   "kerkez",
+   1
+  ],
+  [
+   "face",
+   1
+  ],
+  [
+   "maresca",
+   1
+  ],
+  [
+   "assisted",
+   1
+  ],
+  [
+   "cherki",
+   1
+  ],
+  [
+   "post",
+   1
+  ],
+  [
+   "believe",
    1
   ],
   [
@@ -91,98 +139,78 @@
    1
   ],
   [
-   "race",
+   "everything",
    1
   ],
   [
-   "subs",
-   1
-  ],
-  [
-   "instead",
-   1
-  ],
-  [
-   "right",
-   1
-  ],
-  [
-   "white",
-   1
-  ],
-  [
-   "can't",
-   1
-  ],
-  [
-   "estêvão",
-   1
-  ],
-  [
-   "avoid",
-   1
-  ],
-  [
-   "hidden",
-   1
-  ],
-  [
-   "contract",
-   1
-  ],
-  [
-   "chelsea",
-   1
-  ],
-  [
-   "want",
-   1
-  ],
-  [
-   "clause",
+   "madrid",
    1
   ]
  ],
  "items": [
   {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "NYONI Went Past Half Of Bournemouth's Team #premierleague #liverpool #nyoni",
+   "engagement": 6655,
+   "published": "2026-12-17T02:10:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7720042686731816193"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "McCONNELL Scored His First Liverpool Goal In The Strangest Way #premierleague #liverpool #mcconnell",
+   "engagement": 7223,
+   "published": "2026-12-16T22:10:10+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7720027606862564615"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@ahmedsgoal",
+   "title": "Football players who got abandoned by everyone until one person changed everything #5MinutePlus",
+   "engagement": 50800,
+   "published": "2026-12-16T20:53:22+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7720007795193515295"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "LOOK At Nyoni's Face After What Kerkez Did #premierleague #iraola #kerkez",
+   "engagement": 6122,
+   "published": "2026-12-16T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7719942557769207047"
+  },
+  {
    "platform": "youtube",
    "source": "Míster Seitán",
-   "title": "ZARAGOZA 0-3 BARÇA | BARÇA GOLEA A RIVAL INTOLERABLE | JUAN CARLOS RIVERO Y CHAPI FERRER (DESAHOGO)",
-   "engagement": 35590,
-   "published": "2026-12-15T23:18:43+00:00",
-   "url": "https://www.youtube.com/watch?v=spVKFZ4AREA"
+   "title": "GABRIEL JESÚS DA ARGUMENTOS PARA LA DELANTERA: \"LAMINE - GABRIEL - RAPHINHA\"",
+   "engagement": 41667,
+   "published": "2026-12-16T14:15:27+00:00",
+   "url": "https://www.youtube.com/watch?v=QtH1G1_y3Uk"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "REAL MADRID's Subs Don't Sulk, They Race Instead #realmadrid #laliga",
-   "engagement": 21100,
-   "published": "2026-12-15T18:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7719539292686814482"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "A RIGHT-BACK Just Can't Do That, But Ben White Did #premierleague #arsenal #benwhite",
-   "engagement": 52500,
-   "published": "2026-12-15T14:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7719494908213775624"
+   "title": "CHERKI Scored And Assisted Three, Then Maresca Said This #premierleague #cherki #maresca",
+   "engagement": 5222,
+   "published": "2026-12-16T12:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7719849141727153460"
   },
   {
    "platform": "youtube",
    "source": "Míster Seitán",
-   "title": "ZARAGOZA vs BARÇA | LA COPA A PARTIDO ÚNICO SIEMPRE ES PELIGROSA Y MÁS ANTE UN HISTÓRICO",
-   "engagement": 39577,
-   "published": "2026-12-15T13:27:29+00:00",
-   "url": "https://www.youtube.com/watch?v=rJ8ieyxjnk0"
+   "title": "LA COMISIÓN EUROPEA INVESTIGA AL REAL TRAMPAS POR POSIBLE RECALIFICACIÓN ILEGAL Y TODOS CALLADITOS",
+   "engagement": 44091,
+   "published": "2026-12-16T12:03:38+00:00",
+   "url": "https://www.youtube.com/watch?v=y9N6W6hvtGU"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "ESTÊVÃO's Contract Has A Hidden Clause Chelsea Want To Avoid #premierleague #estevao #chelsea",
-   "engagement": 4776,
-   "published": "2026-12-15T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7719248002010877190"
+   "title": "DON'T Believe Everything Real Madrid Players Post #realmadrid #valverde #mbappe",
+   "engagement": 4410,
+   "published": "2026-12-16T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7719641459934219526"
   }
  ]
 }
