@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-18T04:06:30+00:00",
+ "generated": "2026-12-19T04:08:48+00:00",
  "window_hours": 24,
  "counts": {
-  "youtube": 3,
-  "tiktok": 4
+  "tiktok": 5,
+  "youtube": 3
  },
  "top_terms": [
   [
-   "flick",
+   "endrick",
    2
   ],
   [
@@ -15,154 +15,198 @@
    2
   ],
   [
-   "madridistas",
+   "salir",
    1
   ],
   [
-   "ramón",
+   "retrata",
    1
   ],
   [
-   "culé",
+   "pide",
    1
   ],
   [
-   "álvarez",
+   "trampas",
    1
   ],
   [
-   "cuidado",
+   "laporta",
    1
   ],
   [
-   "benito",
-   1
-  ],
-  [
-   "tener",
-   1
-  ],
-  [
-   "álvaro",
-   1
-  ],
-  [
-   "debería",
-   1
-  ],
-  [
-   "genialidad",
-   1
-  ],
-  [
-   "joao",
-   1
-  ],
-  [
-   "cancelo",
-   1
-  ],
-  [
-   "nueva",
-   1
-  ],
-  [
-   "pedri",
-   1
-  ],
-  [
-   "masia",
-   1
-  ],
-  [
-   "fathers",
-   1
-  ],
-  [
-   "szoboszlai",
-   1
-  ],
-  [
-   "bournemouth",
-   1
-  ],
-  [
-   "following",
-   1
-  ],
-  [
-   "secret",
-   1
-  ],
-  [
-   "united",
-   1
-  ],
-  [
-   "rule",
+   "fuera",
    1
   ],
   [
    "mourinho",
    1
+  ],
+  [
+   "gestión",
+   1
+  ],
+  [
+   "jordi",
+   1
+  ],
+  [
+   "jota",
+   1
+  ],
+  [
+   "referencia",
+   1
+  ],
+  [
+   "defensa",
+   1
+  ],
+  [
+   "chiringuito",
+   1
+  ],
+  [
+   "redes",
+   1
+  ],
+  [
+   "fichajes",
+   1
+  ],
+  [
+   "flick",
+   1
+  ],
+  [
+   "barça",
+   1
+  ],
+  [
+   "worlds",
+   1
+  ],
+  [
+   "admitted",
+   1
+  ],
+  [
+   "himself",
+   1
+  ],
+  [
+   "copa",
+   1
+  ],
+  [
+   "story",
+   1
+  ],
+  [
+   "araújo",
+   1
+  ],
+  [
+   "booking",
+   1
+  ],
+  [
+   "barcola",
+   1
+  ],
+  [
+   "hidden",
+   1
+  ],
+  [
+   "arsenal",
+   1
+  ],
+  [
+   "debate",
+   1
+  ],
+  [
+   "rice",
+   1
+  ],
+  [
+   "ødegaard",
+   1
+  ],
+  [
+   "captaincy",
+   1
+  ],
+  [
+   "answer",
+   1
   ]
  ],
  "items": [
   {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "RAMÓN ÁLVAREZ DE MON y ÁLVARO BENITO, LOS MADRIDISTAS CON LOS QUE EL CULÉ DEBERÍA TENER MÁS CUIDADO",
-   "engagement": 26927,
-   "published": "2026-12-17T17:20:29+00:00",
-   "url": "https://www.youtube.com/watch?v=4iZ9mgbnuZY"
-  },
-  {
-   "platform": "youtube",
-   "source": "Míster Seitán",
-   "title": "¿LA NUEVA GENIALIDAD DE FLICK? | JOAO CANCELO",
-   "engagement": 41066,
-   "published": "2026-12-17T15:06:32+00:00",
-   "url": "https://www.youtube.com/watch?v=EWbtCFuwLn0"
-  },
-  {
    "platform": "tiktok",
    "source": "@ahmedsgoal",
-   "title": "Fathers and sons who both went pro #5MinutePlus",
-   "engagement": 79900,
-   "published": "2026-12-17T14:24:48+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7720278768924806430"
+   "title": "Players who had their dreams get crushed because of an injury #5MinutePlus",
+   "engagement": 24600,
+   "published": "2026-12-18T20:54:13+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7720750210044939551"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "LOOK What Szoboszlai Did On Bournemouth's Goal #premierleague #liverpool #szoboszlai",
-   "engagement": 9409,
-   "published": "2026-12-17T14:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7720255932478803221"
+   "title": "ENDRICK Admitted It Himself After The Copa del Rey Game #premierleague #realmadrid #endrick",
+   "engagement": 7066,
+   "published": "2026-12-18T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7720659064354639124"
   },
   {
    "platform": "youtube",
    "source": "Albert Blaya Sensat",
-   "title": "El próximo PEDRI ya está en La MASIA (y Flick lo sabe)",
-   "engagement": 11782,
-   "published": "2026-12-17T11:35:05+00:00",
-   "url": "https://www.youtube.com/watch?v=1sIaK1YyjP4"
+   "title": "Los FICHAJES que necesita el BARÇA de FLICK (y mi 11 ideal)",
+   "engagement": 15447,
+   "published": "2026-12-18T16:44:21+00:00",
+   "url": "https://www.youtube.com/watch?v=uLoc49-tNG8"
   },
   {
    "platform": "tiktok",
    "source": "@ahmedsgoal",
-   "title": "Football players who got rejected as kids but became one of the best players on the planet #5MinutePlus",
-   "engagement": 59300,
-   "published": "2026-12-17T08:22:34+00:00",
-   "url": "https://www.tiktok.com/@ahmedsgoal/video/7720185404456013069"
+   "title": "Football players who got doubted when they were young but then won the Worlds biggest competitions #5MinutePlus",
+   "engagement": 26000,
+   "published": "2026-12-18T14:54:05+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7720657380555377950"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "ENDRICK RETRATA A MOURINHO Y PIDE SALIR DEL TRAMPAS ¡QUÉ GESTIÓN! ¡AY SI FUERA LAPORTA!",
+   "engagement": 36078,
+   "published": "2026-12-18T14:30:33+00:00",
+   "url": "https://www.youtube.com/watch?v=WnHFG6YXBwE"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "United Are Following Mourinho's Secret Rule #premierleague #manchesterunited",
-   "engagement": 15200,
-   "published": "2026-12-17T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7720008780372643079"
+   "title": "BARCOLA's Reaction To Araújo's Booking Has A Hidden Story #premierleague #liverpool #araujo #barcola",
+   "engagement": 25800,
+   "published": "2026-12-18T14:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7720595953111141653"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "JOTA JORDI SE VA DEL CHIRINGUITO PARA... ¿SER REFERENCIA DEL CLUB EN REDES? | LA DEFENSA DEL CLUB",
+   "engagement": 57491,
+   "published": "2026-12-18T12:00:17+00:00",
+   "url": "https://www.youtube.com/watch?v=euvBesivXzg"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "RICE Or Ødegaard? Arsenal's Captaincy Debate Has An Answer #premierleague #odegaard #arsenal",
+   "engagement": 35800,
+   "published": "2026-12-18T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7720333417463713045"
   }
  ]
 }
