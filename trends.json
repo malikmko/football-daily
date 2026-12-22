@@ -1,52 +1,24 @@
 {
- "generated": "2026-12-21T04:02:54+00:00",
+ "generated": "2026-12-22T04:02:26+00:00",
  "window_hours": 24,
  "counts": {
-  "tiktok": 6
+  "tiktok": 5
  },
  "top_terms": [
   [
-   "defending",
-   2
-  ],
-  [
-   "eight",
+   "rulebooks",
    1
   ],
   [
-   "marked",
+   "completely",
    1
   ],
   [
-   "united",
+   "witnessed",
    1
   ],
   [
-   "card",
-   1
-  ],
-  [
-   "bingo",
-   1
-  ],
-  [
-   "gabriel",
-   1
-  ],
-  [
-   "haaland",
-   1
-  ],
-  [
-   "face",
-   1
-  ],
-  [
-   "training",
-   1
-  ],
-  [
-   "endrick",
+   "chelsea",
    1
   ],
   [
@@ -54,59 +26,75 @@
    1
   ],
   [
-   "during",
+   "victory",
    1
   ],
   [
-   "frimpong",
+   "endrick",
    1
   ],
   [
-   "liverpool",
+   "beating",
    1
   ],
   [
-   "noticed",
+   "went",
    1
   ],
   [
-   "winner",
+   "straight",
    1
   ],
   [
-   "hull",
+   "united",
    1
   ],
   [
-   "city",
+   "rice",
    1
   ],
   [
-   "donnarumma",
+   "declan",
    1
   ],
   [
-   "gifted",
+   "taking",
    1
   ],
   [
-   "christmas",
+   "seriously",
    1
   ],
   [
-   "mainoo",
+   "might",
    1
   ],
   [
-   "downfall",
+   "madueke",
    1
   ],
   [
-   "crazy",
+   "garnacho",
    1
   ],
   [
-   "years",
+   "pure",
+   1
+  ],
+  [
+   "instagram",
+   1
+  ],
+  [
+   "latest",
+   1
+  ],
+  [
+   "comedy",
+   1
+  ],
+  [
+   "activity",
    1
   ]
  ],
@@ -114,50 +102,42 @@
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "UNITED Had Eight Players Defending And Still Marked Nobody #premierleague #manchesterunited",
-   "engagement": 4163,
-   "published": "2026-12-21T02:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7721483090714971399"
+   "title": "Chelsea Witnessed Two Completely Different Rulebooks #premierleague #chelsea",
+   "engagement": 19400,
+   "published": "2026-12-21T23:01:55+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7721896363247586567"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "HAALAND Defending Gabriel Was Not On My Bingo Card #premierleague #gabriel #haaland",
-   "engagement": 5950,
-   "published": "2026-12-20T19:23:33+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7721468946746002706"
+   "title": "LOOK What Endrick Did After Real Madrid’s Victory #laliga #endrick #realmadrid",
+   "engagement": 1759,
+   "published": "2026-12-21T20:15:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7721798859219045640"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "LOOK At Endrick’s Face During Real Madrid Training #laliga #endrick #mourinho #realmadrid",
-   "engagement": 8105,
-   "published": "2026-12-20T17:10:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7721345655175712008"
+   "title": "LOOK Who Declan Rice Went Straight To After Beating United #premierleague #declanrice #arsenal",
+   "engagement": 60600,
+   "published": "2026-12-21T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7721780574905535752"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "Nobody Noticed What FRIMPONG Did After Liverpool’s Winner #premierleague #liverpool #frimpong",
-   "engagement": 38500,
-   "published": "2026-12-20T14:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7721325351883902216"
+   "title": "MADUEKE Might Be Taking This No-Look Football Too Seriously #premierleague #madueke #arsenal",
+   "engagement": 3918,
+   "published": "2026-12-21T14:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7721697480399801607"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "LOOK What Donnarumma Gifted Hull City For Christmas #premierleague #donnarumma #mancity",
-   "engagement": 5688,
-   "published": "2026-12-20T10:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7721315682377551111"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "MAINOO’s Downfall In Just 2 Years Is Crazy #premierleague #manchesterunited #mainoo",
-   "engagement": 7890,
-   "published": "2026-12-20T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7721132772777069842"
+   "title": "GARNACHO’s Latest Instagram Activity Is Pure Comedy #premierleague #garnacho #manchesterunited",
+   "engagement": 18200,
+   "published": "2026-12-21T05:15:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7721484315808369928"
   }
  ]
 }
