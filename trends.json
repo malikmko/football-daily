@@ -1,100 +1,56 @@
 {
- "generated": "2026-12-22T04:02:26+00:00",
+ "generated": "2026-12-23T04:01:21+00:00",
  "window_hours": 24,
  "counts": {
-  "tiktok": 5
+  "tiktok": 3
  },
  "top_terms": [
   [
-   "rulebooks",
+   "unbothered",
    1
   ],
   [
-   "completely",
+   "palmer",
    1
   ],
   [
-   "witnessed",
+   "cole",
    1
   ],
   [
-   "chelsea",
+   "spectator",
    1
   ],
   [
-   "madrid",
+   "dropped",
    1
   ],
   [
-   "victory",
+   "welbeck",
    1
   ],
   [
-   "endrick",
+   "masterclass",
    1
   ],
   [
-   "beating",
+   "trolling",
    1
   ],
   [
-   "went",
+   "footballers",
    1
   ],
   [
-   "straight",
+   "haaland",
    1
   ],
   [
-   "united",
+   "hobby",
    1
   ],
   [
-   "rice",
-   1
-  ],
-  [
-   "declan",
-   1
-  ],
-  [
-   "taking",
-   1
-  ],
-  [
-   "seriously",
-   1
-  ],
-  [
-   "might",
-   1
-  ],
-  [
-   "madueke",
-   1
-  ],
-  [
-   "garnacho",
-   1
-  ],
-  [
-   "pure",
-   1
-  ],
-  [
-   "instagram",
-   1
-  ],
-  [
-   "latest",
-   1
-  ],
-  [
-   "comedy",
-   1
-  ],
-  [
-   "activity",
+   "other",
    1
   ]
  ],
@@ -102,42 +58,26 @@
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "Chelsea Witnessed Two Completely Different Rulebooks #premierleague #chelsea",
-   "engagement": 19400,
-   "published": "2026-12-21T23:01:55+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7721896363247586567"
+   "title": "Cole Palmer Is the Most UNBOTHERED Man in Football #premierleague #chelsea #colepalmer",
+   "engagement": 11300,
+   "published": "2026-12-22T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7722165132171676980"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "LOOK What Endrick Did After Real Madrid’s Victory #laliga #endrick #realmadrid",
-   "engagement": 1759,
-   "published": "2026-12-21T20:15:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7721798859219045640"
+   "title": "Welbeck Just Dropped a SPECTATOR Masterclass #premierleague #chelsea #welbeck",
+   "engagement": 9843,
+   "published": "2026-12-22T14:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7722091784670645505"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "LOOK Who Declan Rice Went Straight To After Beating United #premierleague #declanrice #arsenal",
-   "engagement": 60600,
-   "published": "2026-12-21T18:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7721780574905535752"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "MADUEKE Might Be Taking This No-Look Football Too Seriously #premierleague #madueke #arsenal",
-   "engagement": 3918,
-   "published": "2026-12-21T14:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7721697480399801607"
-  },
-  {
-   "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "GARNACHO’s Latest Instagram Activity Is Pure Comedy #premierleague #garnacho #manchesterunited",
-   "engagement": 18200,
-   "published": "2026-12-21T05:15:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7721484315808369928"
+   "title": "HAALAND’s New Hobby Is Trolling Other Footballers #premierleague #haaland #mancity",
+   "engagement": 3932,
+   "published": "2026-12-22T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7721896936868957447"
   }
  ]
 }
