@@ -1,83 +1,204 @@
 {
- "generated": "2026-12-24T04:01:19+00:00",
+ "generated": "2026-12-29T01:08:18+00:00",
  "window_hours": 24,
  "counts": {
-  "tiktok": 3
+  "tiktok": 4,
+  "youtube": 3
  },
  "top_terms": [
   [
-   "raphinha",
+   "mejor",
+   2
+  ],
+  [
+   "goles",
    1
   ],
   [
-   "done",
+   "silencio",
    1
   ],
   [
-   "gabriel",
+   "tercero",
    1
   ],
   [
-   "konsa",
+   "menos",
    1
   ],
   [
-   "maguire",
+   "europa",
    1
   ],
   [
-   "prime",
+   "encaja",
    1
   ],
   [
-   "turned",
+   "flick",
    1
   ],
   [
-   "bolt",
+   "barça",
    1
   ],
   [
-   "usain",
+   "goleaverage",
    1
   ],
   [
-   "suddenly",
+   "marketing",
    1
   ],
   [
-   "ødegaard",
+   "mastantuono",
    1
   ],
   [
-   "madueke",
+   "pitarch",
+   1
+  ],
+  [
+   "cavernario",
+   1
+  ],
+  [
+   "exitoso",
+   1
+  ],
+  [
+   "racing",
+   1
+  ],
+  [
+   "thiago",
+   1
+  ],
+  [
+   "endrick",
+   1
+  ],
+  [
+   "gonzalo",
+   1
+  ],
+  [
+   "grandes",
+   1
+  ],
+  [
+   "lamine",
+   1
+  ],
+  [
+   "minuteplus",
+   1
+  ],
+  [
+   "motion",
+   1
+  ],
+  [
+   "slow",
+   1
+  ],
+  [
+   "merino",
+   1
+  ],
+  [
+   "rashford",
+   1
+  ],
+  [
+   "words",
+   1
+  ],
+  [
+   "pochettino",
+   1
+  ],
+  [
+   "worry",
+   1
+  ],
+  [
+   "martínez",
+   1
+  ],
+  [
+   "save",
+   1
+  ],
+  [
+   "need",
+   1
+  ],
+  [
+   "stand",
+   1
+  ],
+  [
+   "didn’t",
    1
   ]
  ],
  "items": [
   {
    "platform": "tiktok",
-   "source": "@goallineshorts",
-   "title": "What Raphinha Would Have Done Against Gabriel and Konsa #premierleague #manchesterunited #rashford #raphinha #barcelona",
-   "engagement": 16800,
-   "published": "2026-12-23T18:10:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7722524071539543314"
+   "source": "@ahmedsgoal",
+   "title": "Football players who kept promises they made when they were young #5MinutePlus",
+   "engagement": 6447,
+   "published": "2026-12-28T20:51:24+00:00",
+   "url": "https://www.tiktok.com/@ahmedsgoal/video/7724460279009987853"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "Maguire Suddenly Turned Into Prime USain Bolt #premierleague #manchesterunited #maguire",
-   "engagement": 9325,
-   "published": "2026-12-23T14:00:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7722475333299047698"
+   "title": "Merino Is Playing Football in SLOW MOTION #premierleague #arsenal #merino #arteta",
+   "engagement": 6890,
+   "published": "2026-12-28T18:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7724367319597698322"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "EL BARÇA DE FLICK EL TERCERO QUE MENOS GOLES ENCAJA Y EL MEJOR GOLEAVERAGE DE EUROPA | SILENCIO...",
+   "engagement": 21473,
+   "published": "2026-12-28T17:31:32+00:00",
+   "url": "https://www.youtube.com/watch?v=SqoRXELfb8Y"
+  },
+  {
+   "platform": "youtube",
+   "source": "Míster Seitán",
+   "title": "THIAGO PITARCH AL RACING, GONZALO, LO DE ENDRICK, MASTANTUONO... | EL EXITOSO MARKETING CAVERNARIO",
+   "engagement": 27230,
+   "published": "2026-12-28T14:48:16+00:00",
+   "url": "https://www.youtube.com/watch?v=JnC3mL2W9zc"
   },
   {
    "platform": "tiktok",
    "source": "@goallineshorts",
-   "title": "Look what Madueke noticed about Ødegaard #premierleague #arsenal #odegaard",
-   "engagement": 3230,
-   "published": "2026-12-23T05:05:00+00:00",
-   "url": "https://www.tiktok.com/@goallineshorts/video/7722207781780065588"
+   "title": "Rashford’s Two Words Should WORRY Pochettino #premierleague #manchesterunited #rashford",
+   "engagement": 9862,
+   "published": "2026-12-28T14:00:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7724327067696860434"
+  },
+  {
+   "platform": "youtube",
+   "source": "Albert Blaya Sensat",
+   "title": "LAMINE es MEJOR de lo que crees en los partidos GRANDES",
+   "engagement": 5827,
+   "published": "2026-12-28T11:26:35+00:00",
+   "url": "https://www.youtube.com/watch?v=WBM50vrYKio"
+  },
+  {
+   "platform": "tiktok",
+   "source": "@goallineshorts",
+   "title": "Emi Martínez Didn’t Even Need to STAND UP for This Save #premierleague #chelsea #martinez",
+   "engagement": 61200,
+   "published": "2026-12-28T05:05:00+00:00",
+   "url": "https://www.tiktok.com/@goallineshorts/video/7724120880284011828"
   }
  ]
 }
