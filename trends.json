@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T01:08:18+00:00",
+ "generated": "2026-12-29T04:00:16+00:00",
  "window_hours": 24,
  "counts": {
   "tiktok": 4,
@@ -9,22 +9,6 @@
   [
    "mejor",
    2
-  ],
-  [
-   "goles",
-   1
-  ],
-  [
-   "silencio",
-   1
-  ],
-  [
-   "tercero",
-   1
-  ],
-  [
-   "menos",
-   1
   ],
   [
    "europa",
@@ -43,7 +27,23 @@
    1
   ],
   [
+   "goles",
+   1
+  ],
+  [
    "goleaverage",
+   1
+  ],
+  [
+   "menos",
+   1
+  ],
+  [
+   "tercero",
+   1
+  ],
+  [
+   "silencio",
    1
   ],
   [
@@ -51,11 +51,7 @@
    1
   ],
   [
-   "mastantuono",
-   1
-  ],
-  [
-   "pitarch",
+   "exitoso",
    1
   ],
   [
@@ -63,11 +59,7 @@
    1
   ],
   [
-   "exitoso",
-   1
-  ],
-  [
-   "racing",
+   "endrick",
    1
   ],
   [
@@ -75,11 +67,19 @@
    1
   ],
   [
-   "endrick",
+   "racing",
    1
   ],
   [
    "gonzalo",
+   1
+  ],
+  [
+   "pitarch",
+   1
+  ],
+  [
+   "mastantuono",
    1
   ],
   [
@@ -99,19 +99,11 @@
    1
   ],
   [
-   "slow",
-   1
-  ],
-  [
    "merino",
    1
   ],
   [
-   "rashford",
-   1
-  ],
-  [
-   "words",
+   "slow",
    1
   ],
   [
@@ -123,11 +115,11 @@
    1
   ],
   [
-   "martínez",
+   "rashford",
    1
   ],
   [
-   "save",
+   "words",
    1
   ],
   [
@@ -135,7 +127,15 @@
    1
   ],
   [
+   "save",
+   1
+  ],
+  [
    "stand",
+   1
+  ],
+  [
+   "martínez",
    1
   ],
   [
